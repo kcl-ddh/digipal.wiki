@@ -1,6 +1,7 @@
 [[Home]]
 
 **Using DigiPal**
+* [[Running DigiPal with Kitematic]]
 * [[The Admin Interface]]
 * [[The Annotation Process]]
 * [[Collections]]
