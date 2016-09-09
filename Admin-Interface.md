@@ -1,5 +1,3 @@
-# Admin Interface
- 
 ## Introduction
 The DigiPal framework stores all your information in a **relational database** (more on this later) and offers a visual environment to edit its content. This environment is called the '**admin interface**'. It is basic but user-friendly and its main quality is to be entirely web based. This means that:
 
