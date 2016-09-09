@@ -5,6 +5,7 @@ The tools provided by the Annotator are all placed in the toolbar on the left si
 * Admins can create/delete/edit/share/store annotations
 * Users can create and share annotations, but cannot store them
 
+![Toolbar screenshot](http://www.digipal.eu/static/doc/image2014-9-30%2015-12-13.png?raw=true)
 
 ### Tools list
 
@@ -23,6 +24,9 @@ The tools provided by the Annotator are all placed in the toolbar on the left si
 
 ### Creating and resizing annotation boxes
 To create a new annotation the user needs to select the Drawing Tool from the toolbox (or press Shift+d). Once selected, the user can draw a box by clicking and then dragging the mouse over the intended area. To resize the annotation just adjust the corners.
+
+![Screenshot 1](http://www.digipal.eu/static/doc/image2014-9-30%2015-22-3.png?raw=true)
+![Screenshot 2](http://www.digipal.eu/static/doc/image2014-9-30%2015-35-56.png?raw=true)
 
 ### Saving annotations
 Once an annotation has been drawn, make sure it also is **selected**. Selected annotations will have a blue foreground. After this, you have three ways to save an annotation:
@@ -53,9 +57,11 @@ A notification will pop up informing whether the request has been successful or 
 
 
 ## Settings
+![Settings Screenshot](http://www.digipal.eu/static/doc/image2014-9-30%2015-41-47.png?raw=true)
+
 ### **Annotation boxes**
 
-* **Allow multiple Boxes**_ (default: unchecked)_: this option has the role of managing the number of boxes which are showed to the user when selecting annotations. If checked, a further box will get opened on the window. Otherwise, the current annotation box will be removed, and will be replaced by the box of the annotation selected
+* **Allow multiple Boxes** _(default: unchecked)_: this option has the role of managing the number of boxes which are showed to the user when selecting annotations. If checked, a further box will get opened on the window. Otherwise, the current annotation box will be removed, and will be replaced by the box of the annotation selected
 * **Select multiple annotations** _(default: unchecked)_: this option allows the editor to select multiple annotations
 
 
@@ -63,7 +69,7 @@ A notification will pop up informing whether the request has been successful or 
 This option serves to set the position of the toolbar. It may be:
 
 
-* **Vertical**_ (default: checked)_
+* **Vertical** _(default: checked)_
 * **Horizontal**
 
 
@@ -74,7 +80,7 @@ This option serves to set the position of the toolbar. It may be:
 
 ### Boxes
 
-* **Open Boxes on click**_ (default: checked if normal user, unchecked if admin)_: as a normal user the default behaviour of this option allows to open annotations boxes when clicking on an annotation. As admin they do not get open.
+* **Open Boxes on click** _(default: checked if normal user, unchecked if admin)_: as a normal user the default behaviour of this option allows to open annotations boxes when clicking on an annotation. As admin they do not get open.
 
 
 ### Admin
