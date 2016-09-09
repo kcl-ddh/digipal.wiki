@@ -1,0 +1,68 @@
+The DigiPal framework is a generic system which can be installed and run from your own computer. This will produce an 'empty' version of the framework to which you can then add your own content. If you do this then your version of DigiPal will be for your own private use only; it will not be available on the internet or visible to anyone else.
+
+The recommended way to install DigiPal is using Docker, full instructions for which are available on the [DigiPal Docker page](https://hub.docker.com/r/gnoelddh/digipal/). However, if you are running Windows or MacOS then you can use the Kitematic software which provides a graphical interface and is generally easier to run. The instructions for this are given below. 
+
+**Warning**: To create and run a new instance of DigiPal on your computer, you will need to download and install approximately 1 GB of files. Please ensure that you have enough hard disk space, as well as a good internet connection.
+
+## Installing and Setting Up DigiPal for the first time
+
+The procedure to install and set up DigiPal takes a bit of time but should only need to be done once.
+
+1. Download and install the [Docker Toolbox](https://www.docker.com/products/docker-toolbox) (approx. 120 MB). This includes the Kitematic software which is available for Windows and MacOS.
+1. Run Kitematic. This will start the Docker Virtual Machine which can take a while, depending on your machine. Be patient.
+1. Type 'DigiPal' into the box labelled 'Search for Docker Images from Docker Hub'. Kitematic should then find and show `gnoelddh/digipal`.
+1. Click on 'Create'. This will download the DigiPal image (approx. 800 MB).
+1. Kitematic will automatically start a new instance of the DigiPal server, but will do so with the wrong port mappings. To fix this do one of the following:
+    **Either** 
+    1. Stop the running instance
+    1. Open the Docker CLI (Command Line Interpreter)
+    1. Copy and paste the following into the window: `docker run -t -i -p 8080:8080 -p 8081:8081 -p 2222:22 gnoelddh/digipal`
+    **OR**
+    1. Go to 'Settings' - 'Ports' and enter the values there, then click 'Save'
+
+You should now have DigiPal running on your computer. To access it, click on 'View In Browser' using Kitematic. Note that **you must leave Kitematic running while you are using DigiPal**: if you quit Kitematic then your DigiPal instance will stop working as well.
+
+### Fixing the Image Server
+
+On some machines, particularly Macs, the images will not appear properly. To fix this, an additional step is required. This only needs to be done once.
+
+1. Start the DigiPal server in Kitematic, if necesary.
+1. Copy and paste the URL. Do **not** include the 'http://', and do **not** include any numbers after the colon (e.g. ':8080'). It should be of the form 192.168.90.100
+1. Click on 'Exec' in Kitematic. This will open a new terminal window.
+1. Type the following into the window **exactly** as given, with the 'Return' key after each line:
+
+    ``cd digipal``
+
+    ``vi local_settings.py``
+
+1. Type exactly the following keys. Do not type any other keys, and do not type Return unless specified
+
+    ``/IMAGE_SERVER_HOST<Return>``
+
+    ``wwwdwi<enter the number from Step 2 above><ESC>`` You should now see a line of text something like `IMAGE_SERVER_HOST = '192.168.90.100:8080'`, where the number before the colon is your address from Step 2 above
+
+    ``:wq<Return><Ctrl-D>``
+
+1. Quit the Terminal application
+1. In Kitematic, restart the container
+
+## Running DigiPal
+
+Once you have successfully installed DigiPal then to restart it do the following:
+
+1. Launch Kitematic
+1. Select the container (in the left-hand bar of the Kitematic interface)
+1. Click on 'Start', and wait until Kitematic says 'Running'
+1. Open the URL in your browser
+
+## Shutting Down DigiPal
+
+If you want to stop the DigiPal server, then do the following:
+
+1. In Kitematic, if necessary then select the container in the left of the window
+1. Click on Stop and wait until Kitematic reports that the container is 'Stopped'
+1. Quit Kitematic
+
+## Running Multiple Instances of DigiPal
+
+If you wish then you can run more than one separate instance of DigiPal on your computer, perhaps for different projects or to experiment with different things. Assuming that you already have DigiPal running on your computer, you can repeat the procedure given above under 'Setting up and Installing DigiPal', starting from Step 2, and if necessary then 'Fixing the Image Server' as well. This will create new containers which you can start and stop using Kitematic as described above.
