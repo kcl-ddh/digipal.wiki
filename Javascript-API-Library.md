@@ -14,8 +14,11 @@ Include it in your page:
 ```
  
 
-Alternatively, you can load it from Github:&lt;script src='[https://raw.githubusercontent.com/kclddh/digipal/master/digipal/static/digipal/scripts/api.digipal.js](https://raw.githubusercontent.com/kclddh/digipal/master/digipal/static/digipal/scripts/api.digipal.js)'&gt;&lt;/script&gt;
+Alternatively, you can load it from Github:
 
+```
+&lt;script src='[https://raw.githubusercontent.com/kclddh/digipal/master/digipal/static/digipal/scripts/api.digipal.js](https://raw.githubusercontent.com/kclddh/digipal/master/digipal/static/digipal/scripts/api.digipal.js)'&gt;&lt;/script&gt;
+```
 
 ### Calling the API class
 If you are running the script into a DigiPal instance:
@@ -26,14 +29,12 @@ var dapi = new DigipalAPI({
     crossDomain: false,
     root: '/digipal/api'
 });
-
 ```
 ... otherwise just call it without any options:
 
 
 ```
 var dapi = new DigipalAPI();
-
 ```
 
 ### Making requests
@@ -47,13 +48,11 @@ In the first case, we would have:
 
  
 
-
 ```
 var url = 'graph/12453';
 dapi.request(url, function(data) {
     console.log(data);
 });
-
 ```
 
 
@@ -72,7 +71,6 @@ dapi.graph(12453, function(data) {
 dapi.image(61, function(data) {
     /* ... data ... */
 });
-
 ```
 
 
@@ -96,7 +94,6 @@ dapi.allograph(parameters, function(data) {
 dapi.image([60, 61], function(data) {
     console.log(data);
 });
-
 ```
 
 ### There are two further but optional paramaters.
@@ -104,7 +101,6 @@ dapi.image([60, 61], function(data) {
 ```
 /* Note the paramters select and limit  */
 dapi.request(url, callback, select, limit)
-
 ```
 
 
@@ -133,7 +129,6 @@ dapi.image({
 }, function(data) {
     /* ... your data ... */
 }, [], 1);
-
 ```
 
 ### Every API call returns an object with the following properties:
