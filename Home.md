@@ -13,8 +13,8 @@ The DigiPal Project formally ended on 30 September 2014, but the code is still b
 
 See further http://www.digipal.eu/
 
-_The research leading to these results has received funding from the European Union Seventh Framework Programme (FP7) under grant agreement no. 263751._
-
-Documentation for web site users, database editors, project owners and developers is available on the [Help section of the DigiPal web site](http://www.digipal.eu/help/), for the latest version please visit the [doc folder on GitHub](https://github.com/kcl-ddh/digipal/tree/master/digipal/doc).
+Documentation for web site users, database editors, project owners and developers is available on the [Help section of the DigiPal web site](http://www.digipal.eu/help/), but the latest version is in this wiki.
 
 If you want to run the DigiPal framework on your own machine, please see the instructions on the [DigiPal Docker page](https://registry.hub.docker.com/u/gnoelddh/digipal/).
+
+_The research leading to these results has received funding from the European Union Seventh Framework Programme (FP7) under grant agreement no. 263751 (DigiPal), and the Arts and Humanities Research Council (AHRC) under Grant Reference n° AH/L008041/1 (Models of Authority) and Grant Reference no. AH/L013975/1 (Exon Domesday)_
