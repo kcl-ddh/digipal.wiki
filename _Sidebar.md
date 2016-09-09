@@ -13,5 +13,5 @@
 
 **DigiPal for Developers**
 * [[The Javascript API Library]]
-* [[The Web API Syntax](Web API Syntax)
+* [[The Web API Syntax]]
 * [[Upgrading DigiPal]]
