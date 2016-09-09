@@ -4,9 +4,12 @@ The Digital Lightbox allows two ways to load images onto the workspace: by brows
 #### Browsing the DigiPal Database
 When the Lightbox is loaded without any image from external sources, the browsing window will already be opened to search images. The search engine will search for images based on two properties:
 
-
 1. Place
-2. RepositoryFor example, users can run the query "London" to search for all manuscripts held in London. By running the query, the images shall appear below the form. This may take some time to complete as the images are very big. To load the images onto the workspace, users will need to select those images and then click "Add to workspace". Selected images have a yellow border.
+2. Repository
+
+For example, users can run the query "London" to search for all manuscripts held in London. By running the query, the images shall appear below the form. This may take some time to complete as the images are very big. To load the images onto the workspace, users will need to select those images and then click "Add to workspace". Selected images have a yellow border.
+
+![Lightbox screenshot](http://www.digipal.eu/static/doc/browsing.png?raw=true)
 
 #### Loading images from the local disk
  It is possible to load images from the local disk by clicking the button "Load from file" (look at the image above).
@@ -15,7 +18,7 @@ When the Lightbox is loaded without any image from external sources, the browsin
 Once on the workspace, to work with the images the user will need to select them. There are multiple ways to do so:
 
 
-* Dragging a lazo over the images area
+* Dragging a lasso over the images area
 * selecting/unselecting them one by one by double-clicking on each image
 * From the toolbar, using the buttons "Select All/Unselect all).
 
@@ -39,17 +42,21 @@ Here are listed the available filters to manipulate and transform the images on 
 
 See the image to see how the buttons and sliders are positioned:
 
+![Lightbox screenshot](http://www.digipal.eu/static/doc/toolbar.png?raw=true)
 
 #### Cropping regions
 It is possible to crop any region of an image selected by clicking "Select area to crop" located in the toolbox. After that, the area to be cropped will be resizable inside the image: after that, the user can either proceed by clicking "Crop", or cancel by clicking "Deactivate", which are two buttons that will appear once the area has been activated.
 
-Once an image gets cropped, a window shows the users two choices:
+![Lightbox screenshot](http://www.digipal.eu/static/doc/crop.png?raw=true)
 
+Once an image gets cropped, a window shows the users two choices:
 
 * proceed to see the image
 * close the window and continue working
 
 All images are organized in folders. Each folder represent the image cropped: all the images cropped from one image will be placed in the same folder.
+
+![Lightbox Screenshot](http://www.digipal.eu/static/doc/regions.png?raw=true)
 
 **Note that it is not possible to crop images when the workspace is zoomed in or out, or when the image is rotated. In both the situations, the image and the workspace will be reset to activate the crop feature.**
 
@@ -62,6 +69,7 @@ A naive comparison can be done between two images: the button to compare **two**
 ## Creating Notes
 Users can create a note for each image on the workspace. Similarly to the cropped regions, notes are grouped based on the image associated to the note (the one selected when creating the note). It is possible to use a little WYSIWYG editor to format the content. To create a new note, select one image, and from the toolbar click the button "Add Note". A new window will appear, and the user will have two choices: save the note or discard it.
 
+![Lightbox Screenshot](http://www.digipal.eu/static/doc/note.png?raw=true)
  
 #### Importing notes to the workspace
 Moreover, users can import their notes onto the workspace, and also edit them from there. To do so, go to the notes manager: every note has three buttons (as icons) on the top-right side. They perform three actions:
@@ -71,8 +79,11 @@ Moreover, users can import their notes onto the workspace, and also edit them fr
 * Importing a note to the workspace
 * Editing a note
 
+![Lightbox Screenshot](http://www.digipal.eu/static/doc/note3.png?raw=true)
+
 When imported, the note can dragged, resized, selected along with the images, and edited.
 
+![Lightbox Screenshot](http://www.digipal.eu/static/doc/notes2.png?raw=true)
 ## Managing cropped letters 
 
 ## Using the Workspaces
@@ -83,6 +94,8 @@ The Digital Lightbox has four workspaces users can use to work with their images
 * Displaying the overview and clicking on a workspace
 
 Images can be moved from a workspace to another, by selecting them and dragging them to the icon of the workspace on the bottom-left side of the window.
+
+![Lightbox Screenshot](http://www.digipal.eu/static/doc/workspace.png?raw=true)
 
 ## Importing and Exporting Sessions
 The Lightbox allows users to save the current session in the browser's cache and reload it every time they want.
