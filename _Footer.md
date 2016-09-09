@@ -2,5 +2,5 @@ _The DigiPal Framework has received funding from the European Union Seventh Fram
 
 ![ERC Logo](http://www.digipal.eu/static/digipal/images/logos/erc-logo.gif) 
 ![EU Flag](http://www.digipal.eu/static/digipal/images/logos/flag.jpg)
-![FP7 Logo(http://www.digipal.eu/static/digipal/images/logos/fp7.png)
+![FP7 Logo](http://www.digipal.eu/static/digipal/images/logos/fp7.png)
 ![AHRC Logo](http://www.modelsofauthority.ac.uk/media/uploads/Logos/ahrc_logo_small.png)
