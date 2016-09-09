@@ -1,4 +1,3 @@
-# The Item and its Parts
 The Item is central to the DigiPal database. Essentially, an Item corresponds to a physical object such as a manuscript book. Item here draws on the definition from FRBR:
 
 > The entity defined as _item_ is a concrete entity. It is in many instances a single physical object (e.g., a copy of a one-volume monograph, a single audio cassette, etc.). There are instances, however, where the entity defined as _item_ comprises more than one physical object (e.g., a monograph issued as two separately bound volumes, a recording issued on three separate compact discs, etc.). (FRBR [Section 3.2.4](http://archive.ifla.org/VII/s13/frbr/frbr_current3.htm#3.2))
