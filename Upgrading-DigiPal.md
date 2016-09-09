@@ -1,5 +1,3 @@
-# Upgrading DigiPal
- 
 ## Introduction
 The DigiPal framework is an open source project under continuous development. New versions with bug fixes and new features are released regularly on the [GitHub](https://github.com/kcl-ddh/digipal) website.
 
