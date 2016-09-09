@@ -14,11 +14,11 @@ The procedure to install and set up DigiPal takes a bit of time but should only 
 1. Click on 'Create'. This will download the DigiPal image (approx. 800 MB).
 1. Kitematic will automatically start a new instance of the DigiPal server, but will do so with the wrong port mappings. To fix this do one of the following:
     **Either** 
-    1. Stop the running instance
-    1. Open the Docker CLI (Command Line Interpreter)
-    1. Copy and paste the following into the window: `docker run -t -i -p 8080:8080 -p 8081:8081 -p 2222:22 gnoelddh/digipal`
+    1. Stop the running container by clicking on 'Stop' in Kitematic
+    1. Open the Docker CLI (Command Line Interpreter), by clicking on the icon in the bottom left corner of the Kitematic window
+    1. Copy and paste the following into the window: `docker run -t -i -p 8080:8080 -p 8081:8081 -p 2222:22 gnoelddh/digipal`. You should now see a new container which you should use in future. You can remove the old container if you wish (by clicking on the X by the container's name in Kitematic).
     **OR**
-    1. Go to 'Settings' - 'Ports' and enter the values there, then click 'Save'
+    1. For the existing container, go to 'Settings' - 'Ports' and enter the values there, then click 'Save'
 
 You should now have DigiPal running on your computer. To access it, click on 'View In Browser' using Kitematic. Note that **you must leave Kitematic running while you are using DigiPal**: if you quit Kitematic then your DigiPal instance will stop working as well.
 
