@@ -29,17 +29,15 @@ On some machines, particularly Macs, the images will not appear properly. To fix
 1. Start the DigiPal server in Kitematic, if necesary.
 1. Copy and paste the URL. Do **not** include the 'http://', and do **not** include any numbers after the colon (e.g. ':8080'). It should be of the form 192.168.90.100
 1. Click on 'Exec' in Kitematic. This will open a new terminal window.
-1. Type the following into the window **exactly** as given, with the 'Return' key after each line:
+1. Type **exactly** the following into the window. Do not type any other key, even 'Return', unless specified:
 
-    ``cd digipal``
+    ``cd digipal<Return>``
 
-    ``vi local_settings.py``
-
-1. Type exactly the following keys. Do not type any other keys, and do not type Return unless specified
+    ``vi local_settings.py<Return>``
 
     ``/IMAGE_SERVER_HOST<Return>``
 
-    ``wwwdwi<enter the number from Step 2 above><ESC>`` You should now see a line of text something like `IMAGE_SERVER_HOST = '192.168.90.100:8080'`, where the number before the colon is your address from Step 2 above
+    ``wwwdwi<enter the number from Step 2 above><ESC>`` _You should now see a line of text something like `IMAGE_SERVER_HOST = '192.168.90.100:8080'`, where the number before the colon is your address from Step 2 above_
 
     ``:wq<Return><Ctrl-D>``
 
