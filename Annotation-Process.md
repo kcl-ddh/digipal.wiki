@@ -1,4 +1,3 @@
-# Annotation Process
 # Available tools
 The tools provided by the Annotator are all placed in the toolbar on the left side of the page. They may vary when logged or not logged in as admin:
 
