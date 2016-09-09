@@ -58,7 +58,7 @@ Once you have successfully installed DigiPal then to restart it do the following
 If you want to stop the DigiPal server, then do the following:
 
 1. In Kitematic, if necessary then select the container in the left of the window
-1. Click on Stop and wait until Kitematic reports that the container is 'Stopped'
+1. Click on Stop and wait until Kitematic says 'Stopped'
 1. Quit Kitematic
 
 ## Running Multiple Instances of DigiPal
