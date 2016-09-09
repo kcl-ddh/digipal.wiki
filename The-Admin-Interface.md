@@ -28,11 +28,15 @@ The URL you see in your browser is unique for any table and record in the databa
 
 ## The Index
 
+![Index screenshot](http://www.digipal.eu/static/doc/digipal-admin-index.PNG?raw=true)
+
 To access the database, go to the table index page (/admin). If you are not logged in yet the system will ask you for your username and password. 
 
 The above screen shot shows the Index. The tables have been grouped into fairly arbitrary categories to help you navigate to the right place (e.g. 'Historical Item' is the first table under 'Document' category). The categories are listed on the left hand side. Click one to expand it and see the table it contains. Alternatively you can use the full index in the middle of the page. Clicking a table name will lead you to its Change List.
 
 ## The Change List
+
+![Change Image screenshot](http://www.digipal.eu/static/doc/digipal-admin-change-list.PNG?raw=true)
 
 The screen shot above is the Change List for the Image table. This view shows a grid where each column heading is the name of a field, each line represents a record in the selected table and each cell is the value the record take for that field. The total number of records in the table is displayed at the bottom of the page. DigiPal only shows 100 records per page so you have to use the navigation bar to browse through subsequent pages.
 
@@ -54,6 +58,8 @@ Both actions will take you to the Edit Form.
 
 ## The Edit Form
 
+![Edit Form screenshot](http://www.digipal.eu/static/doc/digipal-edit-form.PNG?raw=true)
+
 The online form let you review and modify the fields of the selected record. You use the text boxes and drop downs to change the values then click the 'Save' button at the bottom to save your modifications to the database and return to the Change List. 'Save and add another' with save the changes and display a new empty form to create a new record. 'Save and continue editing' saves the record and stays on the same form. To cancel your changes click the back button or any other table in the left hand side panel. Please remember that **your changes will be saved only if you click one of the three 'save' buttons**.
 
 There is also a red 'Delete' button to remove the record from the database. A confirmation screen with a warning message and information about the implication of the removal on other dependent records will appear before you can actually complete the deletion.
@@ -73,6 +79,8 @@ On the form itself you will see different types of fields:
 * drop downs is used for foreign keys to other records. In the above screen shot we see that the image record relates to the Item Part 'Beinecke Library 578'. There are two small blue icons on the right hand side of each drop down,:
  * The plus sign allows you to create a new related record. For instance if your image refers to an Item Part which does not yet exist, you click the + to open a new empty form for the creation of a new Item Part record. When you close that new form, you'll return to the Image record form and your new Item Part should be selected in the drop down.
  * The three bars sign opens the form of the record currently selected in the drop down. In the illustration above, a click would open the 'Beinecke Library 578' Item Part form to let you review its data or change it before returning to the original form.
+
+![Relationship form screenshot](http://www.digipal.eu/static/doc/digipal-edit-form-related.PNG?raw=true)
 
 The last sections of the forms often contain expandable links to related records. This usually happens when the current record can have more than one connection to other record types. The above screen shot shows the bottom of the Image form we saw earlier. It is a list of connections between the current Folio Image and the Hands which wrote on that folio. There is only one hand defined here: the 'Main hand'. Clicking this hand entry will show a form to edit the record or a drop down to select the related Hand record. You can remove the connection by clicking the cross near the right border. If you want to define one more hand just click on the second entry called 'Hand-Image Relationship #2' and select a Hand in the drop down. You can also click the plus sign as explained above to add the hand record if it not yet in the database.
 
