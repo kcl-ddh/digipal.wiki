@@ -5,7 +5,7 @@
 * [[The Annotation Process]]
 * [[Collections]]
 * [[Content Permissions]]
-* [The Lightbox]]
+* [[The Lightbox]]
 
 **The Data Model**
 * [[Items and their Parts]]
