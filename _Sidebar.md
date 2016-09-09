@@ -1,17 +1,17 @@
-[Home]()
+[[Home]]
 
 **Using DigiPal**
-* [Admin Interface](The Admin Interface)
-* [Annotation Process](The Annotation Process)
-* [Collections](Collections)
-* [Content Permissions](Content Permissions)
-* [The Lightbox](The Lightbox)
+* [The Admin Interface](Admin Interface)
+* [The Annotation Process](Annotation Process)
+* [[Collections]]
+* [[Content Permissions]]
+* [The Lightbox](Lightbox)
 
 **The Data Model**
-* [Items and their Parts](Items and their Parts)
-* [Hands and Scribes](Hands and Scribes)
+* [[Items and their Parts]]
+* [[Hands and Scribes]]
 
 **DigiPal for Developers**
-* [Javascript API Library](The Javascript API Library)
-* [Web API Syntax](The Web API Syntax)
-* [Upgrading DigiPal](Upgrading DigiPal)
+* [The Javascript API Library](Javascript API Library)
+* [The Web API Syntax](Web API Syntax)
+* [[Upgrading DigiPal]]
