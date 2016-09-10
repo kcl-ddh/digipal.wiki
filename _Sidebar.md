@@ -14,6 +14,7 @@
 * [[Letters and Other Symbols]]
 
 **DigiPal for Developers**
+* [[Installing DigiPal on a Web Server]]
 * [[The Javascript API Library]]
 * [[The Web API Syntax]]
 * [[Upgrading DigiPal]]
