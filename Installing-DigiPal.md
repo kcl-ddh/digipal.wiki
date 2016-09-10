@@ -1,1 +1,0 @@
-Docker is now the recommended way to install the DigiPal framework on your machine, documentation for which is found on the [DigiPal Docker page](https://registry.hub.docker.com/u/gnoelddh/digipal/).
