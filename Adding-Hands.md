@@ -1,4 +1,4 @@
-_The following assumes that you are already familiar with the Admin interface. If not then please read [[The Admin Interface]] first. It also assumes that you have already created your Item (e.g. manuscript) for this Hand. If not then please follow the instructions in [[Adding New Items (Manuscripts)]] first._
+_The following assumes that you are already familiar with the Admin interface. If not then please read [[The Admin Interface]] first. It also assumes that you have already created your Item (e.g. manuscript) for this Hand. If not then please follow the instructions in [[Adding Items (Manuscripts)]] first._
 
 _The DigiPal database contains a large number of fields, many of which are very specific and most of which are not necessary for basic use of the framework. The documentation here describes only the essential fields, so any boxes on forms which are not described can be safely ignored._
 
