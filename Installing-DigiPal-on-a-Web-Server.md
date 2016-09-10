@@ -1,4 +1,4 @@
-Docker is the recommended way to install the DigiPal framework on your machine, and documentation for this is available on the [DigiPal Docker page](https://registry.hub.docker.com/u/gnoelddh/digipal/). However, if you are an advanced user and wish to set up DigiPal as a production site then the following notes will be helpful.
+Docker is the recommended way to install the DigiPal framework on your machine, and documentation for this is available on the [DigiPal Docker page](https://registry.hub.docker.com/u/gnoelddh/digipal/) and [[Running DigiPal with Kitematic]]. However, if you are an advanced user and wish to set up DigiPal as a production site then the following notes will be helpful.
 
 ### Download DigiPal
 Using GIT:You need to have git installed. On a Ubuntu/Debian system, you can do that by running the following command in your terminal:
@@ -6,7 +6,7 @@ Using GIT:You need to have git installed. On a Ubuntu/Debian system, you can do 
 ```
 sudo apt-get install git
 ```
-For all the other versions, you can find them at the address [http://git-scm.com/downloads](http://git-scm.com/downloads)
+For all the other versions, you can find them at the address <http://git-scm.com/downloads>.
  
 
 The recommended way to download Digipal is to run this the following commands in your terminal: 
@@ -23,7 +23,7 @@ git checkout v1.0
 ```
 Where v1.0 is the version you want to install. For newer versions please regularly consult the [DigiPal releases page](https://github.com/kcl-ddh/digipal/releases).
 
-Alternatively, you can download the project ZIP folder at the address [https://github.com/kcl-ddh/digipal/archive/master.zip](https://github.com/kcl-ddh/digipal/archive/master.zip).
+Alternatively, you can download the project ZIP folder at <https://github.com/kcl-ddh/digipal/archive/master.zip>.
 
 ### Installing Requirements
 A basic requirement to install DigiPal is having [Python](https://www.python.org/) 2.6+ installed (we don't support Python 3).
@@ -47,7 +47,7 @@ To see or manually install all the requirements, consult the requirements.txt fi
 ### Database
 **In order to run the DigiPal Database we used a [PostgreSQL](http://www.postgresql.org/) database server. Therefore, we recommend you to use PostgreSQL as well since we cannot ensure that the database will work on other database management systems.**
 
-First you'll need to create an empty database, a database user and grant that user permissions on that database. You can do that with the [PgAdmin ](http://www.pgadmin.org/)user interface or from the command line. Either way you'll need sufficient privilege on the database system to carry out those operations. If you've installed PosgreSQL yourself then you can use the 'posgres' user and the its password to access the database shell:
+First you'll need to create an empty database, a database user and grant that user permissions on that database. You can do that with the [PgAdmin](http://www.pgadmin.org/) user interface or from the command line. Either way you'll need sufficient privilege on the database system to carry out those operations. If you've installed PosgreSQL yourself then you can use the 'posgres' user and the its password to access the database shell:
 
 ```
 psql -U postgres
@@ -87,7 +87,7 @@ By using the system terminal, go to your DigiPal root folder, and then run:
 ```
 python manage.py runserver
 ```
-Run you browser at the address [http://localhost:8000](http://localhost:8000/)
+Run you browser at the address <http://localhost:8000>
 
 This is enough to get you started, but you should then then set this up with a proper production-level web server according to your local setup.
 
