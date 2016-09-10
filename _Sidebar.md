@@ -3,7 +3,6 @@
 **Using DigiPal**
 * [[Running DigiPal with Kitematic]]
 * [[Collections]]
-* [[Content Permissions]]
 * [[The Lightbox]]
 
 **The Data Model**
@@ -15,6 +14,7 @@
 * [[The Admin Interface]]
 * [[Adding New Items (Manuscripts)]]
 * [[Rebuilding the Indices]]
+* [[Content Permissions]]
 * [[The Annotation Process]]
 
 **DigiPal for Developers**
