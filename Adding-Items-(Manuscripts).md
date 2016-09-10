@@ -19,7 +19,7 @@ Once you are logged into the Admin Interface, this is the procedure to add new i
 1. If you wish then add information in the other fields.
 1. Click 'Save'.
 
-Your manuscript should now be in the system. Note, however, that it will not appear in any search results until you rebuild the index, for which see [[Rebuilding the Indices]]. You will probably now wish to [[add a new Hand|Adding Hands]] or [[add a new image|Adding Images]].
+Your manuscript should now be in the system. Note, however, that it will not appear in any search results until you rebuild the index, for which see [[Rebuilding the Indices]]. You will probably now wish to [[add a new Hand|Adding Hands and Scribes]] or [[add a new image|Adding Images]].
 
 ## Add a New Repository
 If you wish to add a new Repository which is not already in the system, then this is the procedure:
