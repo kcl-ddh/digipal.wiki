@@ -1,4 +1,4 @@
-In order to start annotating, you must have already created at least one set of item records ([[Item Part, Current Item and Historical Item|Adding Item Parts (Manuscripts)]]), with at least one corresponding [[image|Adding Images]], at least one [[hand associated with that image|Adding Hands]], and a suitable set of symbols. If you have not done this then please follow the appropriate steps in the relevant pages.
+In order to start annotating, you must have already created at least one set of item records ([[Item Part, Current Item and Historical Item|Adding Items (Manuscripts)]]), with at least one corresponding [[image|Adding Images]], at least one [[hand associated with that image|Adding Hands and Scribes]], and a suitable set of symbols. If you have not done this then please follow the appropriate steps in the relevant pages.
 
 # Available tools
 The tools provided by the Annotator are all placed in the toolbar on the left side of the page. They may vary when logged or not logged in as admin:
