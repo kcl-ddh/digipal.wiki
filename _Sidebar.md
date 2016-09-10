@@ -11,6 +11,7 @@
 **The Data Model**
 * [[Items and their Parts]]
 * [[Hands and Scribes]]
+* [[Letters and Other Symbols]]
 
 **DigiPal for Developers**
 * [[The Javascript API Library]]
