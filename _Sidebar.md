@@ -15,9 +15,10 @@
 * [[Adding Items (Manuscripts)]]
 * [[Adding Images]]
 * [[Adding Hands and Scribes]]
-* [[Rebuilding the Indices]]
+* [[Adding Symbols (Letters)]]
 * [[Content Permissions]]
 * [[The Annotation Process]]
+* [[Rebuilding the Indices]]
 
 **DigiPal for Developers**
 * [[Installing DigiPal on a Web Server]]
