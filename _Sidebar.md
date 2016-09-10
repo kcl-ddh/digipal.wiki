@@ -1,7 +1,9 @@
 [[Home]]
 
-**Using DigiPal**
+**Getting Started**
 * [[Running DigiPal with Kitematic]]
+
+**Using DigiPal**
 * [[Collections]]
 * [[The Lightbox]]
 
