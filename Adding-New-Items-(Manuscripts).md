@@ -19,7 +19,7 @@ Once you are logged into the Admin Interface, this is the procedure to add new i
 1. If you wish then add information in the other fields.
 1. Click 'Save'.
 
-Your manuscript should now be in the system. Note, however, that it will not appear in any search results until you rebuild the index, for which see [[Rebuilding the Indices]].
+Your manuscript should now be in the system. Note, however, that it will not appear in any search results until you rebuild the index, for which see [[Rebuilding the Indices]]. You will probably now wish to [[add a new Hand|Add a New Hand]] or [[add a new image|Add a New Image]].
 
 ## Add a New Repository
 If you wish to add a new Repository which is not already in the system, then this is the procedure:
@@ -30,4 +30,3 @@ If you wish to add a new Repository which is not already in the system, then thi
 1. Place: Select the place (the physical location, normally the town or city) from the drop-down list, adding a new one if necessary.
     To add a new place name, click on the blue '+' beside 'Place', and enter the name of the place in the 'Name' field of the form that will pop up.
 1. Click 'Save'. This will bring you back to your Current Item Edit Form.
-
