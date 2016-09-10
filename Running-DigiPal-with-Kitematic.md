@@ -44,6 +44,8 @@ On some machines, particularly Macs, the images will not appear properly. To fix
 1. Quit the Terminal application
 1. In Kitematic, restart the container
 
+You should now have a functioning version of the DigiPal instance. The default login and password for the Admin Interface (to enter new data) is `admin` and `admin`: **you must change these immediately to something more secure** (for which see further [[The Admin Interface]]). 
+
 ## Running DigiPal
 
 Once you have successfully installed DigiPal then to restart it do the following:
