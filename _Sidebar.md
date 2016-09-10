@@ -12,7 +12,9 @@
 
 **Entering New Content**
 * [[The Admin Interface]]
-* [[Adding New Items (Manuscripts)]]
+* [[Adding Items (Manuscripts)]]
+* [[Adding Images]]
+* [[Adding Hands and Scribes]]
 * [[Rebuilding the Indices]]
 * [[Content Permissions]]
 * [[The Annotation Process]]
