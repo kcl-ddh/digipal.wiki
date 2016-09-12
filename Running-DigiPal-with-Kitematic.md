@@ -20,7 +20,7 @@ The procedure to install and set up DigiPal takes a bit of time but should only 
     **OR**
     1. For the existing container, go to 'Settings' - 'Ports' and enter the values there, then click 'Save'
 
-You should now have DigiPal running on your computer. To access it, click on 'View In Browser' using Kitematic: this should open your web browser showing an empty version of the DigiPal front page which you can then start to fill (see the 'Adding Content' pages in this wiki). Note that **you must leave Kitematic running while you are using DigiPal**: if you quit Kitematic then your DigiPal instance will stop working as well.
+You should now have DigiPal running on your computer. To access it, click on 'View In Browser' using Kitematic: this should open your web browser showing an empty version of the DigiPal front page which you can then start to fill (see the 'Entering New Content' pages in this wiki). Note that **you must leave Kitematic running while you are using DigiPal**: if you quit Kitematic then your DigiPal instance will stop working as well.
 
 ### Fixing the Image Server
 
