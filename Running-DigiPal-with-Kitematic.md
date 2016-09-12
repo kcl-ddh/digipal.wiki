@@ -27,7 +27,7 @@ You should now have DigiPal running on your computer. To access it, click on 'Vi
 On some machines, particularly Macs, the images will not appear properly. To fix this, an additional step is required. This only needs to be done once.
 
 1. Start the DigiPal server in Kitematic, if necesary.
-1. Copy and paste the URL. Do **not** include the 'http://', and do **not** include any numbers after the colon (e.g. ':8080'). It should be of the form 192.168.90.100
+1. Copy or make a note of the URL. Do **not** include the 'http://', and do **not** the colon or any numbers after it (e.g. ':8080'). The part that you copy should look something like 192.168.90.100
 1. Click on 'Exec' in Kitematic. This will open a new terminal window.
 1. Type **exactly** the following into the window. Do not type any other key, even 'Return', unless specified:
 
