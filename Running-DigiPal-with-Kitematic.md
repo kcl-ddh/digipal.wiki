@@ -45,7 +45,7 @@ In summary, there is one line in a settings file which needs to be changed. Beca
 
     _[Your cursor should now be at the start of a line which reads IMAGE_SERVER_HOST = 'localhost:8081'. We will now change that line.]_
 
-    ``wwwdwi``
+    ``wwwdwi`` _[Do NOT press <Return> at this point!]_
 
     _[Each time you press 'w' you should see the cursor jump forward until it is at the start of the word 'localhost'. Pressing 'dw' should then delete the word 'localhost'. When you press 'i', nothing should appear to happen except that the word 'INSERT' will (probably) appear at the bottom of your window. This means that we are now in 'Insert' mode and you can type in new text.]_
 
