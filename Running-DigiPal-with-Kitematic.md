@@ -28,22 +28,40 @@ The default login and password for the Admin Interface (to enter new data) are `
 
 On some machines, particularly Macs, the images will not appear properly. To fix this, an additional step is required. This only needs to be done once.
 
+In summary, there is one line in a settings file which needs to be changed. Because of the way the setup works, you cannot easily use a conventional text editor to make the change. Instead you need to use a very old and not user-friendly (but very reliable) editor called vi.
+
 1. Start the DigiPal server in Kitematic, if necesary.
 1. Copy or make a note of the URL. Do **not** include the 'http://', and do **not** the colon or any numbers after it (e.g. ':8080'). The part that you copy should look something like 192.168.90.100
 1. Click on 'Exec' in Kitematic. This will open a new terminal window.
-1. Type **exactly** the following into the window. Do not type any other key, even 'Return', unless specified:
+1. Type **exactly** the following into the window. Do not type any other key, even 'Return', unless specified. However, the text in _[square brackets and italics]_ are descriptions to help you so you should not type these.
 
     ``cd digipal<Return>``
 
     ``vi local_settings.py<Return>``
 
+    _[This command should open the local_settings.py file in your window, so you should now see the contents of the file.]_
+
     ``/IMAGE_SERVER_HOST<Return>``
 
-    ``wwwdwi<enter the number from Step 2 above><ESC>`` _You should now see a line of text something like `IMAGE_SERVER_HOST = '192.168.90.100:8080'`, where the number before the colon is your address from Step 2 above_
+    _[Your cursor should now be at the start of a line which reads IMAGE_SERVER_HOST = 'localhost:8081'. We will now change that line.]_
 
-    ``:wq<Return><Ctrl-D>``
+    ``wwwdwi``
 
-1. Quit the Terminal application
+    _[Each time you press 'w' you should see the cursor jump forward until it is at the start of the word 'localhost'. Pressing 'dw' should then delete the word 'localhost'. When you press 'i', nothing should appear to happen except that the word 'INSERT' will (probably) appear at the bottom of your window. This means that we are now in 'Insert' mode and you can type in new text.]_
+
+    ``<Type or paste in the number from Step 2 above, then press ESC>`` 
+
+    _[You should now see a line of text something like `IMAGE_SERVER_HOST = '192.168.90.100:8081'`, where the number before the colon is your address from Step 2 above. After you press <ESC>, the word 'INSERT' should no longer be visible.]_
+
+    ``:wq<Return>``
+
+    _[This should now save your changes and bring you back to the command line]_
+
+    ``<Ctrl-D>``
+
+    _[This should now exit the terminal (your window will probably still be visible but you will probably see a different cursor, or perhaps cannot type anything at all).]_
+
+1. Now Quit the Terminal application
 1. In Kitematic, restart the container
 
 You should now have a functioning version of the DigiPal instance.
