@@ -22,6 +22,8 @@ The procedure to install and set up DigiPal takes a bit of time but should only 
 
 You should now have DigiPal running on your computer. To access it, click on 'View In Browser' using Kitematic: this should open your web browser showing an empty version of the DigiPal front page which you can then start to fill (see the 'Entering New Content' pages in this wiki). Note that **you must leave Kitematic running while you are using DigiPal**: if you quit Kitematic then your DigiPal instance will stop working as well.
 
+The default login and password for the Admin Interface (to enter new data) are `admin` and `admin`. **You must change these immediately to something more secure** (for which see further [[The Admin Interface]]). 
+
 ### Fixing the Image Server
 
 On some machines, particularly Macs, the images will not appear properly. To fix this, an additional step is required. This only needs to be done once.
@@ -44,7 +46,7 @@ On some machines, particularly Macs, the images will not appear properly. To fix
 1. Quit the Terminal application
 1. In Kitematic, restart the container
 
-You should now have a functioning version of the DigiPal instance. The default login and password for the Admin Interface (to enter new data) is `admin` and `admin`: **you must change these immediately to something more secure** (for which see further [[The Admin Interface]]). 
+You should now have a functioning version of the DigiPal instance.
 
 ## Running DigiPal
 
