@@ -31,7 +31,7 @@ On some machines, particularly Macs, the images will not appear properly. To fix
 In summary, there is one line in a settings file which needs to be changed. Because of the way the setup works, you cannot easily use a conventional text editor to make the change. Instead you need to use a very old and not user-friendly (but very reliable) editor called vi.
 
 1. Start the DigiPal server in Kitematic, if necesary.
-1. Copy or make a note of the URL. Do **not** include the 'http://', and do **not** the colon or any numbers after it (e.g. ':8080'). The part that you copy should look something like 192.168.90.100
+1. Copy or make a note of the URL. Do **not** include the 'http://', and do **not** the colon or any numbers after it (e.g. ':8080'). The part that you copy should be an IP address, that is, it should consist of four numbers separated by '.' (e.g. '192.168.90.100')
 1. Click on 'Exec' in Kitematic. This will open a new terminal window.
 1. Type **exactly** the following into the window. Do not type any other key, even 'Return', unless specified. However, the text in _[square brackets and italics]_ are descriptions to help you so you should not type these.
 
@@ -49,7 +49,7 @@ In summary, there is one line in a settings file which needs to be changed. Beca
 
     _[Each time you press 'w' you should see the cursor jump forward until it is at the start of the word 'localhost'. Pressing 'dw' should then delete the word 'localhost'. When you press 'i', nothing should appear to happen except that the word 'INSERT' will (probably) appear at the bottom of your window. This means that we are now in 'Insert' mode and you can type in new text.]_
 
-    ``<Type or paste in the number from Step 2 above, then press ESC>`` 
+    ``<Type or paste in the IP address from Step 2 above, then press ESC>`` 
 
     _[You should now see a line of text something like `IMAGE_SERVER_HOST = '192.168.90.100:8081'`, where the number before the colon is your address from Step 2 above. After you press <ESC>, the word 'INSERT' should no longer be visible.]_
 
