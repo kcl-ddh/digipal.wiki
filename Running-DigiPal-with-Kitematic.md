@@ -26,14 +26,14 @@ The default login and password for the Admin Interface (to enter new data) are `
 
 ### Fixing the Image Server
 
-On some machines, particularly Macs, the images will not appear properly. To fix this, an additional step is required. This only needs to be done once.
+On some machines, particularly Macs, the images will not appear properly. To fix this, an additional step is required. This only needs to be done once, and we will ensure that this step will not be necessary in future versions of the framework.
 
 In summary, there is one line in a settings file which needs to be changed. Because of the way the setup works, you cannot easily use a conventional text editor to make the change. Instead you need to use a very old and not user-friendly (but very reliable) editor called vi.
 
 1. Start the DigiPal server in Kitematic, if necesary.
 1. Copy or make a note of the URL. Do **not** include the 'http://', and do **not** the colon or any numbers after it (e.g. ':8080'). The part that you copy should be an IP address, that is, it should consist of four numbers separated by '.' (e.g. '192.168.90.100')
 1. Click on 'Exec' in Kitematic. This will open a new terminal window.
-1. Type **exactly** the following into the window. Do not type any other key, even 'Return', unless specified. However, the text in _[square brackets and italics]_ are descriptions to help you so you should not type these.
+1. Type **exactly** the following into the window. Do not type any other key, even 'Return', unless specified. Be careful not to mis-type the commands, either: in some systems the backspace and delete keys do not work, and even small errors can have dramatic effects. However, the text in _[square brackets and italics]_ are descriptions to help you so you should not type these.
 
     ``cd digipal<Return>``
 
