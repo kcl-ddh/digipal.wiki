@@ -5,10 +5,10 @@ The python description of the data model used by the Text Viewer/Editor of the t
 The main tables are:
 
 * **TextContent**: one textual 'representation' of an item part. 'Representation' is quite open: it can be a translation, a transcription, a codicological description, etc.
-* **TextContentXML**: one XML instance of the of TextContent. TextContent is only a container, a TextContentXML record holds the entire XML representation in one field. One TextContent could, in principle, have multiple TextContentXML associated to it. It was designed that way to allow different mark up of the same text. In practice the framework assumes there is only one instance at the moment. The framework can deal efficiently with a very large XML document. More about this below.
-* **TextContentXMLCopy**: a backup of a TextContentXML. Backups can be done manually by pressing the save button in the editor. Or automatically on a regular basis. There are no interface at the moment to view or restore a copy. This would require further development. There are command line tools to list and restore copies.
-* **TextUnit**: a 'virtual' Django model that represents a piece of the XML found in a TextContentXML at a precise (sub)location. TextUnit can be customised to into Entries (e.g. Exon) or Clauses (e.g. Models of Authority).
-* **TextAnnotation**: a link between a DigiPal Annotation and a unit of text.
+* **TextContentXML**: one XML instance of the of TextContent. TextContent is only a container whereas a TextContentXML record holds the entire XML representation in one field. One TextContent could, in principle, have multiple TextContentXML associated to it. It was designed that way to allow different markups of the same text. In practice though the framework currently assumes there is only one instance. The framework can deal efficiently with a very large XML document. More about this below.
+* **TextContentXMLCopy**: a compressed backup of the entire XML document stored in a TextContentXML. Backups occur at a regular interval or when a user presses the save button in the Text Editor. There is no interface yet to view or restore a copy. This would require further development. However there are command line tools to list and restore copies.
+* **TextUnit**: a 'virtual' Django model that represents a piece of the XML found in a TextContentXML at a precise (sub)location. With very small addition to the code, a TextUnit can be customised to into something more specific, for example an Entry (e.g. Exon) or a Clause (e.g. Models of Authority).
+* **TextAnnotation**: a link between a DigiPal Annotation and a unit of text. 
 
 # Locations, Location Types and Sublocations
 
@@ -24,4 +24,4 @@ There is also the notion of **sublocation** in the location system. A sublocatio
 
 Every TextContent has a type. It can be a translation, a transcription, ... You can also define your own types in the database. Many things in the framework can be customised according to the type: the rendering of the markup in the text viewer and search result by using type-aware CSS rules, the auto-markup process (i.e. conversion from plain text conventions into XML markup), the actual buttons in the Text Editor to mark-up different parts of the text.
 
-The mark-up is currently compatible with XHTML but it is designed to map easily to other schemas. One current limitation of the Text Editor is the absence of editorial interface for the definition of attributes.
+The mark-up is currently compatible with XHTML but it is designed to map easily with other schemas (e.g. TEI). One current limitation of the Text Editor is the absence of editorial interface for the definition of attributes.
