@@ -8,6 +8,7 @@ The Digital Resource and Database for Palaeography, Manuscript Studies and Diplo
 - Inscriptions on medieval coins in the Bibliothèque Nationale de France (PIM)
 - [The palaeography and codicology of the Exon Domesday Book (Exon Domesday/The Conqueror's Commissioners)](http://www.exondomesday.ac.uk)
 - [Twelfth-century cursive charters from Scotland (Models of Authority)](https://www.modelsofauthority.ac.uk)
+- 'Proof-of-concept' experiments have also been done using the framework on Chinese, Mayan hieroglyphs, modern (20th-century) draft manuscripts, Cuneiform, early West Semitic scripts, and an analysis of halos in Renaissance painting.
 
 The DigiPal Project formally ended on 30 September 2014, but the code is still being updated and extended as part of the follow-on projects listed above.
 
