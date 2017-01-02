@@ -1,6 +1,6 @@
-## Digital Resource for and Database of Palaeography, Manuscripts and Diplomatic.
+## The DigiPal Framework
 
-The Digital Resource and Database for Palaeography, Manuscript Studies and Diplomatic (DigiPal) was a project funded by the European Research Council to bring digital technology to bear on scholarly discussion of medieval handwriting. A large part of this work has been the development of a freely-available generalised framework for the online presentation of images with structured annotations and data which allows scholars to search for, view, and organise detailed characteristics of handwriting or other material in both verbal and visual form. This GitHub repository presents the code for that framework. To date it is being used for the following material:
+The DigiPal framework is generic, open-source software for the analysis and presentation of palaeographical and related materials and texts. It was first developed as part of the Digital Resource and Database for Palaeography, Manuscript Studies and Diplomatic (DigiPal), a project funded by the European Research Council to bring digital technology to bear on scholarly discussion of medieval handwriting. A large part of this work has been the development of a freely-available generalised framework for the online presentation of images with structured annotations and data which allows scholars to search for, view, and organise detailed characteristics of handwriting or other material in both verbal and visual form. It was then extended as part of subsequent projects, particularly Models of Authority and the Conqueror's Commissioners, both of which were funded by the Arts and Humanities Research Council (AHRC, UK). To date it is being used for the following material:
 - [Writing in Old English from the eleventh century (DigiPal)](http://digipal.eu)
 - Fragments of manuscripts from Scandinavia written in the eleventh century (ScandiPal)
 - The decoration and script of fifteenth-century manuscripts in Hebrew from the Iberian Peninsula (SephardiPal)
@@ -10,6 +10,6 @@ The Digital Resource and Database for Palaeography, Manuscript Studies and Diplo
 - [Twelfth-century cursive charters from Scotland (Models of Authority)](https://www.modelsofauthority.ac.uk)
 - 'Proof-of-concept' experiments have also been done using the framework on Chinese, Mayan hieroglyphs, modern (20th-century) draft manuscripts, Cuneiform, early West Semitic scripts, and an analysis of halos in Renaissance painting.
 
-The DigiPal Project formally ended on 30 September 2014, but the code is still being updated and extended as part of the follow-on projects listed above.
+The DigiPal Project formally ended on 30 September 2014, but the framework is still being updated and extended as part of the follow-on projects listed above.
 
 If you want to run the DigiPal framework on your own machine, please see the instructions on the [DigiPal Docker page](https://registry.hub.docker.com/u/gnoelddh/digipal/) or the brief notes under [[Running DigiPal with Kitematic]].
