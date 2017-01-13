@@ -2,6 +2,7 @@
 
 **Getting Started**
 * [[Running DigiPal with Kitematic]]
+* [[Changing or Resetting Passwords]]
 
 **Using DigiPal**
 * [[Collections]]
