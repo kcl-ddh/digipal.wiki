@@ -83,4 +83,4 @@ If you wish then you can run more than one separate instance of DigiPal on your 
 
 ## What Next?
 
-In order to start adding new content, you will need to log in to [[The Admin Interface]]. To do this, the login and password are `admin` and `admin`. **You must change these immediately to something more secure** (for which see further [[The Admin Interface]]). You can then start to add new content, for which see [[Adding Items (Manuscripts)]], [[Adding Images]], and so on.
+In order to start adding new content, you will need to log in to [[The Admin Interface]]. To do this, the login and password are `admin` and `admin`. **You must change these immediately to something more secure** (for which see further [[Changing or Resetting Passwords]]). You can then start to add new content, for which see [[Adding Items (Manuscripts)]], [[Adding Images]], and so on.
