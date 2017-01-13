@@ -12,8 +12,8 @@ If you or someone on your project team has an admin account and can access it (i
 ## 3. I have forgotten my password and I do not know anyone else with 'superuser' admin rights
 The most likely example of this is if you have installed DigiPal using Docker on your own system but have now forgotten your password.
 
-1. First, you need to get access to the Django command line. If you are using Docker and Kitematic then simply click on the 'Exec' button (with a '>_' in a circle). If you are using a different setup then you must ask your system administrator, then skip to the second set of instructions.
-1. If necessary, navigate to the top of the DigiPal Django directory. You should be able to see a file called manage.py. If you are using the default Docker setup then you will already be in the right directory so you can skip this step.
+1. First, you need to get access to the Django command line. If you are using Docker and Kitematic then simply click on the 'Exec' button in Kitematic (the one with a '>_' in a circle). If you are not using Kitematic then you must check the documentation for your system or ask your system administrator.
+1. If you are using the default Docker setup then you will already be in the right directory so you can skip this step. If you are using another system then you may need to use `cd` in the command line to change to the top of the DigiPal Django directory. If you type the command `ls` then you should get a list of files which includes one called manage.py. 
 1. Now type `python manage.py changepassword *username*`, replacing `*username*` with the username of the user whose password you wish to change.
 1. You should now see a prompt 'Password:' – enter the new password, and then enter it again when it asks you to verify.
 1. Type `Ctrl-D` to exit the shell, and then close the command line window.
