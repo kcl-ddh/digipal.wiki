@@ -1,6 +1,6 @@
 The DigiPal framework is a generic system which can be installed and run from your own computer. This will produce an 'empty' version of the framework to which you can then add your own content. If you do this then your version of DigiPal will be for your own private use only; it will not be available on the internet or visible to anyone else.
 
-The recommended way to install DigiPal is using Docker, full instructions for which are available on the [DigiPal Docker page](https://hub.docker.com/r/gnoelddh/digipal/). However, if you are running Windows or MacOS then you can use the Kitematic software which provides a graphical interface to Docker and is generally easier to run. The instructions for this are given here. 
+The recommended way to install DigiPal is using Docker. Docker itself is relatively unfriendly to use, but if you are running Windows or MacOS then you can use Kitematic which provides a graphical interface to Docker and is generally easier to run. The instructions for this graphical procedure are given here; if you want to use Docker directly then see [DigiPal Docker page](https://hub.docker.com/r/gnoelddh/digipal/). 
 
 **Warning**: To create and run a new instance of DigiPal on your computer, you will need to download and install approximately 1 GB of files. Please ensure that you have enough hard disk space, as well as a good internet connection.
 
