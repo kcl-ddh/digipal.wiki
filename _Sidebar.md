@@ -1,8 +1,9 @@
 [[Home]]
 
 **Getting Started**
-* [[Running DigiPal with Kitematic]]
+* [[Installing and Running DigiPal]]
 * [[Changing or Resetting Passwords]]
+* [[Fixing broken images in Docker]]
 
 **Using DigiPal**
 * [[Collections]]
