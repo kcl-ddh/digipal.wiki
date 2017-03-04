@@ -4,13 +4,11 @@ Note also that these instructions assume that you do not have an old version of 
 
 **Warning**: To create and run a new instance of DigiPal on your computer, you will need to download and install approximately 1 GB of files. Please ensure that you have enough hard disk space, as well as a good internet connection.
 
-## Windows or Mac users
-
-### Installing and Setting Up DigiPal for the first time
+## Installing and Setting Up DigiPal for the first time
 
 The procedure to install and set up DigiPal takes a bit of time but should only need to be done once.
 
-1. Download and install [Docker for Mac](https://docs.docker.com/docker-for-mac/), [Docker for Windows](https://docs.docker.com/docker-for-windows/) or [Docker for Linux]((https://docs.docker.com/engine/installation/linux/).
+1. Download and install [Docker for Mac](https://docs.docker.com/docker-for-mac/), [Docker for Windows](https://docs.docker.com/docker-for-windows/) or [Docker for Linux](https://docs.docker.com/engine/installation/linux/).
 1. Run Docker. This will start the Docker Virtual Machine which can take a while, depending on your machine. Be patient.
 1. Open a command line on your computer. On the Mac, run 'Terminal'; on the PC it's 'cmd'
 1. In the terminal that appears, type the following line **exactly** (the best is to copy and paste it), then hit <Return>:
