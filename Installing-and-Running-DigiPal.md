@@ -15,15 +15,14 @@ The procedure to install and set up DigiPal takes a bit of time but should only 
   `docker run -d -t -i -p 8080:8080 -p 8081:8081 -p 2222:22 gnoelddh/digipal`
   The system will automatically start downloading the DigiPal framework. You will see a lot of strange messages on the screen; don't worry about what they mean. This step may take some time, however, as it is downloading approximately 1GB of data. Be patient!
 
-You should now have a functioning and running version of the DigiPal instance, which you should be able to see by pointing your browser to `http://localhost:8080`
-
-Depending on your system and which version of Docker you run, you may have a problem where the images do not appear properly. If this happens then follow the instructions in [[Fixing Broken Images in Docker]].
+You should now have a functioning and running version of the DigiPal instance, which you should be able to see by pointing your browser to `http://localhost:8080`. However, depending on your system and which version of Docker you run, it may be that this URL does not work. In that case, you will have to run Kitematic (see below) and go to the page from there. If this happens then you will probably also have a problem where the images do not appear properly, in which case you will need to follow the instructions in [[Fixing Broken Images in Docker]].
 
 ## Running, Starting and Stopping DigiPal
 
 ### Running, Starting and Stopping DigiPal from Kitematic (Windows or Mac)
 
 Once you have successfully installed DigiPal then the easiest way to start, stop or restart it do the following:
+
 1. Run Docker if necessary. If you can see the Docker icon (a whale with boxes on it) then Docker is already running.
 1. From the Docker icon, launch Kitematic
 1. In the left-hand bar of the Kitematic interface, you should see a heading 'Container', with one entry. Click on that. (If you have more than one then select the one with 'digipal' written faintly beneath it.) 
