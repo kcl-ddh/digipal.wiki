@@ -17,6 +17,8 @@ The procedure to install and set up DigiPal takes a bit of time but should only 
 
 You should now have a functioning and running version of the DigiPal instance, which you should be able to see by pointing your browser to `http://localhost:8080`
 
+Depending on your system and which version of Docker you run, you may have a problem where the images do not appear properly. If this happens then follow the instructions in [[Fixing Broken Images in Docker]].
+
 ## Running, Starting and Stopping DigiPal
 
 ### Running, Starting and Stopping DigiPal from Kitematic (Windows or Mac)
