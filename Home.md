@@ -12,4 +12,4 @@ The DigiPal framework is generic, open-source software for the analysis and pres
 
 The DigiPal Project formally ended on 30 September 2014, but the framework is still being updated and extended as part of the follow-on projects listed above.
 
-If you want to run the DigiPal framework on your own machine, please see the instructions on the [DigiPal Docker page](https://registry.hub.docker.com/u/gnoelddh/digipal/) or the brief notes under [[Running DigiPal with Kitematic]].
+If you want to run the DigiPal framework on your own machine, please see [[Running DigiPal with Kitematic]].
