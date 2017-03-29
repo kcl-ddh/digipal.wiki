@@ -11,7 +11,7 @@ The procedure to install and set up DigiPal takes a bit of time but should only 
 1. Download and install [Docker for Mac](https://docs.docker.com/docker-for-mac/), [Docker for Windows](https://docs.docker.com/docker-for-windows/) or [Docker for Linux](https://docs.docker.com/engine/installation/linux/).
 1. Run Docker. This will start the Docker Virtual Machine which can take a while, depending on your machine. Be patient.
 1. Open a command line on your computer. On the Mac, run 'Terminal'; on the PC it's 'cmd'
-1. In the terminal that appears, type the following line **exactly** (the best is to copy and paste it), then hit <Return>:
+1. In the terminal that appears, type the following line **exactly** (the best is to copy and paste it), then hit Return:
   `docker run -d -t -i -p 8080:8080 -p 8081:8081 -p 2222:22 gnoelddh/digipal`
   The system will automatically start downloading the DigiPal framework. You will see a lot of strange messages on the screen; don't worry about what they mean. This step may take some time, however, as it is downloading approximately 1GB of data. Be patient!
 
@@ -31,7 +31,7 @@ Once you have successfully installed DigiPal then the easiest way to start, stop
 By default, Docker will start automatically whenever you restart your computer, but you can change this from 'Preferences' in the Docker menu.
 
 ### Running, Starting and Stopping DigiPal from the Command Line (Windows, Mac or Linux)
-To start and stop DigiPal after installing it you need to know the name of the container. To do this, run `docker -ps -a` in the terminal or command line to get the name of all containers; make note of the name of your container. Then you can simply use `docker start [container]` and `docker stop [container]` to start and stop.
+As an alternative to Kitematic, you can also start and stop Docker from the command line. First, you need to find out the name of the container by running `docker -ps -a` in the terminal or command line to get the name of all containers; make note of the name of your container. Then you can simply use `docker start [container]` and `docker stop [container]` to start and stop.
 
 ## Running Multiple Instances of DigiPal
 
