@@ -12,13 +12,13 @@ The tools provided by the Annotator are all placed in the toolbar on the left si
 ### Tools list
 
 * **Fullscreen:** enlarges the image layer to the whole windows
-* **Select tool:** selected by default, allows users to select/deselect annotations
-* **Zoom:** allows to zoom the layer in
+* **Select tool:** allows users to select/deselect annotations and drag the image around
+* **Zoom:** draggable selection rectangle to zoom in to a specific area
 * **Refresh:** refreshes layer and annotations without refreshing the whole page
 * **Editorial Annotations:** allows editors to create descriptive annotations not linked to any graph
 * **Save:** saves the selected annotations
 * **Delete:** deletes the selected annotations
-* **Modify tool:** allows existing annotations to be re-shaped
+* **Modify tool:** allows existing annotations to be resized
 * **Drawing tool:** allows users to draw annotations
 
 
