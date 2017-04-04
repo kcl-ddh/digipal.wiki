@@ -95,19 +95,14 @@ This option serves to filter the list of allographs to annotate the image.
 
 ## Keyboard Shortcuts
 
-* **Select:** Shift + g
-* **Draw:** Shift + r
-* **Save:** Shift + s
-* **Delete:** Shift + Backspace
-* **Transform:** Shift + t
-* **Fullscreen:** Shift + f
-* **Zoom:** Shift + z
-* **Move right:** Shift + right arrow
-* **Move left:** Shift + left arrow
-* **Move up:** Shift + up arrow
-* **Move down:** Shift + down arrow
-* **Highlight/Un-highlight unsaved annotations:** u
-
- 
-
-_Debora Matos_
+* **Select:** g
+* **Draw:** r
+* **Save:** s
+* **Delete:** Backspace
+* **Fullscreen:** f
+* **Zoom tool:** z
+* **Move right:** right arrow
+* **Move left:** left arrow
+* **Move up:** up arrow
+* **Move down:** down arrow
+* **switch between Select and Draw:** space bar
