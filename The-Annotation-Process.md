@@ -52,10 +52,10 @@ A notification will pop up informing whether the request has been successful or 
 ### Annotations' colours meaning
 
 * **Blue:** the annotation is selected (stored or not stored, described or not described)
-* **Yellow:** the annotation does not contain any feature, that is, it is not described. If **not** stored, yellow annotations are pink
+* **Yellow:** the annotation does not contain any feature, that is, it is not described. If **not** saved, yellow annotations are pink
 * **Green:** there is an annotation and it is stored
 * **Red:** an error has come up while drawing it
-* **Pink:** when an annotation is not saved
+* **Pink:** when an annotation has not been not saved
 
 
 ## Settings
@@ -106,3 +106,4 @@ This option serves to filter the list of allographs to annotate the image.
 * **Move up:** up arrow
 * **Move down:** down arrow
 * **switch between Select and Draw:** space bar
+* **constrain the aspect ratio of the rectangle when resizing:** hold down shift
