@@ -31,7 +31,7 @@ e.g. `GET /digipal/api/annotation/1000,1001/`
 => retrieves annotation records with id = 1000 or 1001 
 
 ### :filter
-Any Django valid QuerySet filter that can be applied to the model specified in :content_type. 
+Any valid [Django QuerySet filter](https://docs.djangoproject.com/en/1.11/ref/models/querysets/#field-lookups) that can be applied to the model specified in :content_type. 
 Note that filters must start with an underscore. You can use more than one filter.
 
 String values shouldn't be surrounded by quotes and booleans can be expressed 
