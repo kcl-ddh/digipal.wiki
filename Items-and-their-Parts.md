@@ -10,7 +10,18 @@ A more complex example is Cambridge, Corpus Christi College MSS 162 and 178. Ori
 
 
 * Two Current Items: CCCC 162 and CCCC 178
-* Three Historical Items: CCCC 162 pp. 1–138 and 161–564; CCCC 178 pp. 1–270 + CCCC 162 pp. 139–60; and CCCC 178, pp. 287–457
-* Four Item Parts: CCCC 162, pp. 1–138; CCCC 162, pp. 161–564; CCCC 178, pp. 1–270, and CCCC 178, pp. 287–457
+* Four Item Parts: 
+  1. CCCC 162, pp. 1–138 and 161–564
+  1. CCCC 162, pp. 139–60
+  1. CCCC 178, pp. 1–270
+  1. CCCC 178, pp. 287–457
+* Three Historical Items: 
+  1. Homilies (Gneuss no. 50), comprising what today is CCCC 162 pp. 1–138 and 161–564
+  1. _Hexameron_ etc. (Gneuss no. 54), comprising what today is CCCC 162 pp. 139–60 + CCCC 178 pp. 1–270
+  1. Bilingual _Rule_ (Gneuss no. 55), comprising what today is CCCC 178, pp. 287–457
+
+This can be represented in the following diagramme:
+
+![](http://www.digipal.eu/static/doc/Item%20ER%20Diagram.jpg?raw=true)
 
 _Peter Stokes_
