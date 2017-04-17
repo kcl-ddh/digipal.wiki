@@ -34,6 +34,7 @@ Using PIP: Before installing the requirements, please make sure you have the fol
 * postgresql-9.3
 * postgresql-server-dev-9.3
 * libmysqlclient-dev
+* ImageMagick
 
 After that, run in the terminal the following command:
 
