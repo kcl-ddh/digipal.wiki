@@ -1,4 +1,4 @@
-**This page is now obsolete. It is kept here for people with older systems, but it is recommended that you install DigiPal on your local machine using Docker for Mac or Docker for Windows rather than Docker Toolbox as described here. See [[Running DigiPal with Docker]].**
+**This page is now obsolete. It is kept here for people with older systems, but it is recommended that you install DigiPal on your local machine using Docker for Mac or Docker for Windows rather than Docker Toolbox as described here. See [[Installing and Running DigiPal]].**
 
 The DigiPal framework is a generic system which can be installed and run from your own computer. This will produce an 'empty' version of the framework to which you can then add your own content. If you do this then your version of DigiPal will be for your own private use only; it will not be available on the internet or visible to anyone else.
 
