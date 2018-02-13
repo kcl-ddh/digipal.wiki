@@ -1,4 +1,13 @@
+
+The following instructions were written for the now legacy Archetype/DigiPal 1.0. If you have installed Archetype with Docker, please see upgrade instructions on [Dockerhub](https://hub.docker.com/r/kingsdigitallab/archetype/). If you are not on Docker the **following instruction are no longer complete and up to date** but may give you some idea of the steps involved. **Please always back up your data before you attempt an upgrade**.
+
+
+***
+
+# DEPRECATED instructions (for version 1.0 or older)
+
 ## Introduction
+
 The DigiPal framework is an open source project under continuous development. New versions with bug fixes and new features are released regularly on the [GitHub](https://github.com/kcl-ddh/digipal) website.
 
 **We recommend that you always use the latest stable version of the code** rather than the current development version. The development version (labeled '**master**') is for software developers only. To install the latest stable version, go to the [DigiPal release page](https://github.com/kcl-ddh/digipal/releases) and look at the highest version number, then click that number to see the release notes, if any. We recommend you use git tools from the command line to clone and checkout that particular version on your machine.
