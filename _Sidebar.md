@@ -5,7 +5,7 @@
 **Getting Started**
 * [[Installing and Running Archetype]]
 
-**Using DigiPal**
+**Using Archetype**
 * [[Collections]]
 * [[The Lightbox]]
 
@@ -27,7 +27,7 @@
 **Customising the framework**
 * [[Text Editor (customisations)]]
 
-**Archetype for Developers**
+**Archetype for developers**
 * [[Installing DigiPal on a Web Server]]
 * [[The Javascript API Library]]
 * [[The Web API Syntax]]
