@@ -1,4 +1,5 @@
 [[Home]]
+[[Change Log]]
 
 **Getting Started**
 * [[Installing and Running DigiPal]]
