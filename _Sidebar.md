@@ -28,7 +28,7 @@
 * [[Text Editor (customisations)]]
 
 **Archetype for developers**
-* [[Installing DigiPal on a Web Server]]
+* [[Installing Archetype on a Web Server]]
 * [[The Javascript API Library]]
 * [[The Web API Syntax]]
 * [[Upgrading Archetype]]
