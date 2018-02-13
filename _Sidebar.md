@@ -31,7 +31,7 @@
 * [[Installing DigiPal on a Web Server]]
 * [[The Javascript API Library]]
 * [[The Web API Syntax]]
-* [[Upgrading DigiPal]]
+* [[Upgrading Archetype]]
 
 **Troubleshooting**
 * [[Changing or Resetting Passwords]]
