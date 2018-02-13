@@ -1,50 +1,75 @@
+## Words of warning
+
+Some of those customisations require you to edit the code or the settings files. The syntax is either Python or Javascript and every punctuation mark, separator and very important. The customisations marked as 'intermediate' level can be done by someone who has some basic experience with a modern computer language. The ones marked as 'advanced' should be undertaken only be an experienced software developer.
+
+The case is also important. X is different from x. Using the wrong syntax or case is likely to cause errors which will be difficult to debug. It is highly recommended that you back up your data before making any change. It is also strongly recommended that you take careful note of the location of the files you change and copy the original sample of the code (and files) that you are about to change so you can easily revert to them without having to restore your site from backups. 
+
 ## Add new types of texts (since version 1.2.2) 
 
-Level: advanced (requires programming skills)
+**Level**: advanced (requires programming skills)
 
 TODO
 
 ## The tool bar (since version 2.1.1)
 
-Level: intermediate
+**Level**: intermediate
 
 When you click the pencil icon on the Text Editor to move to edit mode, a new toolbar appear on top of the text box. It contains additional buttons to mark up selected parts of the text.
 
 To customise the toolbar, open `local_settings.py` (or create it if it doesn't exist yet, it should be located under the /digipal_project folder, alongside settings.py) and edit or add the following settings variable:
 
-`TEXT_EDITOR_OPTIONS_CUSTOM = {`
+```
+TEXT_EDITOR_OPTIONS_CUSTOM = {
     'toolbars': {
         'default': 'psclear undo redo pssave | psconvert | psclause | psClauseSecondary | psperson | pslocation | psex pssupplied psdel | code ',
     }
-`}`
+}
+```
 
 In that variable, the string:
 `'psclear undo redo pssave | psconvert | psclause | psClauseSecondary | psperson | pslocation | psex pssupplied psdel | code '` is a list of buttons. There is a code for each button, for instance psclear is the 'cross' icon that is used to clear a mark up, 'undo' is the undo button, etc. '|' represents a vertical separator to visually group buttons in the toolbar. 
 
-Since version 2.2.1 you can also customise the toolbar for any type of content. For instance, if you only need an undo and redo button in translations, use the following definition:
+Since version 2.2.1 you can also customise the toolbar for any type of texts. For instance, if you only need an undo and redo button while editing the translations, use the following definition:
 
-`TEXT_EDITOR_OPTIONS_CUSTOM = {`
+```
+TEXT_EDITOR_OPTIONS_CUSTOM = {
     'toolbars': {
         'default': 'psclear undo redo pssave | psconvert | psclause | psClauseSecondary | psperson | pslocation | psex pssupplied psdel | code ',
         'translation': 'undo redo',
     }
-`}`
+}
+```
 
-By default the following content types can be customised: 'translation', 'transcription' (please use lower case).
+In that example transcriptions will use the 'default' toolbar because there is 'transcription' toolbar defined.
+
+Here is the full list of available buttons:
+* psclear: clear the markup
+* undo
+* redo
+* pssave: save the text to the database
+* psconvert: convert notational conventions into mark up, e.g. | into line break, 7 into a tironian sign, ...
+* psclause: primary diplomatic clauses
+* psClauseSecondary: 
 
 ## Add new buttons (since version 2.2.1)
 
-Level: intermediate
+**Level**: intermediate
 
 TODO
 
 ## The style of the texts (since version 1.2.2)
 
-Level: intermediate
+**Level**: intermediate
 
 TODO
 
-## Display settings (since version 1.2.2) 
+## conversions of notational shorthands 
+
+**Level**: advanced
+
+TODO
+
+## Display settings (since version 1.2.2)
 
 Level: advanced
 
