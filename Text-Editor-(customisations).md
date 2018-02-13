@@ -8,7 +8,7 @@ The customisations marked as '**intermediate**' level can be done by someone who
 
 Archetype is a flexible framework that has been and can still be customised for very different types of texts and corpora. However in order to keep your instance upgradable and repairable **you should absolutely not edit any code within the docker container or outside of the digipal_project folder**.
 
-## Add new types of texts (since version 1.2.2) 
+## Types of texts (since version 1.2.2) 
 
 **Level**: advanced (requires programming skills)
 
