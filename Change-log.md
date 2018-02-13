@@ -4,7 +4,7 @@ Please go to [Archetype Dockerhub](https://hub.docker.com/r/kingsdigitallab/arch
 
 ## New features
 
-The mark-up buttons in the Text Editor can now be customised via local_settings.py.
+The mark-up buttons in the Text Editor can now be customised via local_settings.py. See [[Text Editor (customisations)]] for more details.
 
 ## Releases
 
