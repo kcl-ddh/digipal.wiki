@@ -24,7 +24,10 @@
 * [[The Annotation Process]]
 * [[Rebuilding the Indices]]
 
-**DigiPal for Developers**
+**Customising the framework**
+* [[Text-Editor-(customisations)]]
+
+**Archetype for Developers**
 * [[Installing DigiPal on a Web Server]]
 * [[The Javascript API Library]]
 * [[The Web API Syntax]]
