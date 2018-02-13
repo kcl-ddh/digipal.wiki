@@ -1,10 +1,12 @@
 ## Words of warning
 
-Some of those customisations require you to edit the code or the settings files. The syntax is either Python or Javascript and every punctuation mark, separator and very important. The customisations marked as 'intermediate' level can be done by someone who has some basic experience with a modern computer language. The ones marked as 'advanced' should be undertaken only be an experienced software developer.
+Some of those customisations require you to edit the code or the settings files. **The syntax is** either Python or Javascript and every punctuation mark, separator and **very important**. The case is also important. X is different from x. Using the wrong syntax or case is likely to cause errors that will temporarily break part or all of your site and might be difficult to debug. 
 
-The case is also important. X is different from x. Using the wrong syntax or case is likely to cause errors that will temporarily break part or all of your site and might be difficult to debug. It is highly recommended that you back up your data before making any change. It is also strongly recommended that you take careful note of the location of the files you change and copy the original sample of the code (and files) that you are about to change so you can easily revert to them without having to restore your site from backups.
+The customisations marked as '**intermediate**' level can be done by someone who has some basic experience with a modern computer language. The ones marked as '**advanced**' should be undertaken only be an experienced software developer.
 
-Archetype is a flexible framework that has been and can still be customised for very different types of texts and corpora. However in order to keep your instance upgradable and repairable you absolutely should not edit any code within the docker container or outside of the digipal_project folder.
+**It is highly recommended that you back up your data before making any change. It is also strongly recommended that you take careful note of the location of the files you change and copy the original sample of the code (and files) that you are about to change so you can easily revert to them without having to restore your site from backups.**
+
+Archetype is a flexible framework that has been and can still be customised for very different types of texts and corpora. However in order to keep your instance upgradable and repairable **you should absolutely not edit any code within the docker container or outside of the digipal_project folder**.
 
 ## Add new types of texts (since version 1.2.2) 
 
