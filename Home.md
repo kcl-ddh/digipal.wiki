@@ -1,4 +1,4 @@
-See the [[Change Log]] for more details.
+## [[Change Log]]
 
 ## Archetype
 
