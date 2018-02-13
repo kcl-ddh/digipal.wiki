@@ -2,8 +2,6 @@
 
 **Getting Started**
 * [[Installing and Running DigiPal]]
-* [[Changing or Resetting Passwords]]
-* [[Fixing broken images in Docker]]
 
 **Using DigiPal**
 * [[Collections]]
@@ -14,7 +12,7 @@
 * [[Hands and Scribes]]
 * [[Letters and Other Symbols]]
 
-**Entering New Content**
+**Editorial interface**
 * [[The Admin Interface]]
 * [[Adding Items (Manuscripts)]]
 * [[Adding Images]]
@@ -29,3 +27,7 @@
 * [[The Javascript API Library]]
 * [[The Web API Syntax]]
 * [[Upgrading DigiPal]]
+
+**Troubleshooting**
+* [[Changing or Resetting Passwords]]
+* [[Fixing broken images in Docker]]
