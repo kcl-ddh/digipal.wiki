@@ -1,5 +1,7 @@
 **This page is now obsolete. It is kept here for people with older systems, but it is recommended that you install DigiPal on your local machine using Docker for Mac or Docker for Windows rather than Docker Toolbox as described here. See [[Installing and Running DigiPal]].**
 
+# Deprecated instructions
+
 The DigiPal framework is a generic system which can be installed and run from your own computer. This will produce an 'empty' version of the framework to which you can then add your own content. If you do this then your version of DigiPal will be for your own private use only; it will not be available on the internet or visible to anyone else.
 
 The recommended way to install DigiPal is using Docker. Docker itself is relatively unfriendly to use, but if you are running Windows or MacOS then you can use Kitematic which provides a graphical interface to Docker and is generally easier to run. The instructions for this graphical procedure are given here; if you want to use Docker directly then see [DigiPal Docker page](https://hub.docker.com/r/gnoelddh/digipal/). 
