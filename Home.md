@@ -1,4 +1,4 @@
-Latest version: **2.2.1**, Feb 2018. See the [[Change Log]] for more details.
+See the [[Change Log]] for more details.
 
 ## Archetype
 
