@@ -14,4 +14,4 @@ Archetype (previously called "the DigiPal framework") is a generic, open-source 
 
 The DigiPal Project formally ended on 30 September 2014, but the framework is still being updated and extended as part of the follow-on projects listed above.
 
-If you want to run the DigiPal framework on your own machine, please see [[Installing and Running DigiPal]].
+If you want to run the DigiPal framework on your own machine, please see [[Installing and Running Archetype]].
