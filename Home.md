@@ -1,3 +1,5 @@
+Latest version: **2.2.1**, Feb 2018. See the [[Change Log]] for more details.
+
 ## Archetype
 
 Archetype (previously called "the DigiPal framework") is a generic, open-source software for the analysis and presentation of palaeographical and related materials and texts. It was first developed as part of the Digital Resource and Database for Palaeography, Manuscript Studies and Diplomatic (DigiPal), a project funded by the European Research Council to bring digital technology to bear on scholarly discussion of medieval handwriting. A large part of this work has been the development of a freely-available generalised framework for the online presentation of images with structured annotations and data which allows scholars to search for, view, and organise detailed characteristics of handwriting or other material in both verbal and visual form. It was then extended as part of subsequent projects, particularly Models of Authority and the Conqueror's Commissioners, both of which were funded by the Arts and Humanities Research Council (AHRC, UK). To date it is being used for the following material:
