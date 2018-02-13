@@ -2,7 +2,7 @@
 
 Some of those customisations require you to edit the code or the settings files. The syntax is either Python or Javascript and every punctuation mark, separator and very important. The customisations marked as 'intermediate' level can be done by someone who has some basic experience with a modern computer language. The ones marked as 'advanced' should be undertaken only be an experienced software developer.
 
-The case is also important. X is different from x. Using the wrong syntax or case is likely to cause errors which will be difficult to debug. It is highly recommended that you back up your data before making any change. It is also strongly recommended that you take careful note of the location of the files you change and copy the original sample of the code (and files) that you are about to change so you can easily revert to them without having to restore your site from backups. 
+The case is also important. X is different from x. Using the wrong syntax or case is likely to cause errors that will temporarily break part or all of your site and might be difficult to debug. It is highly recommended that you back up your data before making any change. It is also strongly recommended that you take careful note of the location of the files you change and copy the original sample of the code (and files) that you are about to change so you can easily revert to them without having to restore your site from backups. 
 
 ## Add new types of texts (since version 1.2.2) 
 
