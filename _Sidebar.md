@@ -25,7 +25,7 @@
 * [[Rebuilding the Indices]]
 
 **Customising the framework**
-* [[Text-Editor-(customisations)]]
+* [[Text Editor (customisations)]]
 
 **Archetype for Developers**
 * [[Installing DigiPal on a Web Server]]
