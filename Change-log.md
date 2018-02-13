@@ -1,3 +1,4 @@
+Please go to [Archetype Dockerhub](https://hub.docker.com/r/kingsdigitallab/archetype/) page to learn which version you are using and how to upgrade your existing site.
 
 # 2.2.1 - 13 Feb 2018
 
