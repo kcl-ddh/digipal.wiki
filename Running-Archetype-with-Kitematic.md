@@ -1,4 +1,4 @@
-**This page is now obsolete. It is kept here for people with older systems, but it is recommended that you install DigiPal on your local machine using Docker for Mac or Docker for Windows rather than Docker Toolbox as described here. See [[Installing and Running Archetype]].**
+**This page is now obsolete. It is kept here for people with older systems, but it is recommended that you install Archetype on your local machine using Docker for Mac or Docker for Windows rather than Docker Toolbox as described here. See [[Installing and Running Archetype]].**
 
 # Deprecated instructions
 
