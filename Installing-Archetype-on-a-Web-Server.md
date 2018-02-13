@@ -1,6 +1,8 @@
-Docker is the recommended way to install the DigiPal framework on your machine, and documentation for this is available on the [DigiPal Docker page](https://registry.hub.docker.com/u/gnoelddh/digipal/) and [[Running DigiPal with Kitematic]]. However, if you are an advanced user and wish to set up DigiPal as a production site then **the following, obsolete notes** written for legacy version 1.0 may contain some helpful information. **For more up to date information please consult the content of the /build folder in github and see how the Docker instance works**.
+Docker is now the recommended way to install the DigiPal framework on your machine, and documentation for this is available on the [DigiPal Docker page](https://registry.hub.docker.com/u/gnoelddh/digipal/) and [[Running DigiPal with Kitematic]]. However, if you are an advanced user and wish to set up DigiPal as a production site then **the following, obsolete notes** written for legacy version 1.0 may contain some helpful information. **For more up to date information please consult the content of the /build folder in github and see how the Docker instance works**.
 
 ***
+
+# DEPRECATED instructions
 
 ### Download DigiPal
 Using GIT:You need to have git installed. On a Ubuntu/Debian system, you can do that by running the following command in your terminal:
