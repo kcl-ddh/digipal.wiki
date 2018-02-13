@@ -3,7 +3,7 @@
 [[Change Log]]
 
 **Getting Started**
-* [[Installing and Running DigiPal]]
+* [[Installing and Running Archetype]]
 
 **Using DigiPal**
 * [[Collections]]
