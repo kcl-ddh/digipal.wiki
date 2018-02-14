@@ -46,22 +46,64 @@ TEXT_EDITOR_OPTIONS_CUSTOM = {
 
 In that example transcriptions will use the 'default' toolbar because there is 'transcription' toolbar defined.
 
-Here is the full list of available buttons:
+Here is the list of some commonly used buttons:
 * psclear: clear the markup
-* undo
-* redo
+* undo: undo the last action
+* redo: redo the last action
 * pssave: save the text to the database
 * psconvert: convert notational conventions into mark up, e.g. | into line break, 7 into a tironian sign, ...
 * psclause: primary diplomatic clauses
-* psClauseSecondary: 
+* psClauseSecondary: secondary diplomatic clauses
+* psperson: name or title of a person
+* pslocation: a place name
+* psex: expansion
+* pssupplied: supplied text
+* psdel: deleted text
+* code: HTML editor
 
-## Add new buttons (since version 2.2.1)
+## Custom mark up buttons (since version 2.2.1)
+
+**Level**: intermediate
+
+```
+TEXT_EDITOR_OPTIONS_CUSTOM = {
+    'buttons': {
+        'mynation': {'label': 'Nation', 'xml': '<span data-tei="country" data-tei-type="nation">{}</span>'},
+        'mystate': {'label': 'State', 'xml': '<span data-tei="region" data-tei-type="state">{}</span>'},
+        'myplaces': {'label': 'Places', 'buttons': ['mynation', 'mystate']},
+    }
+    'toolbars': {
+        'default': 'psclear undo redo pssave | myplaces ',
+    }
+}
+```
+
+The above configuration in your local_settings.py adds three new buttons to tag regions and states in the Text Editor.
+* mynation: a button to mark up a Nation name
+* mystate: a button to mark up a State name
+* myplaces: a dropdown to group mynation and mystate buttons on the toolbar
+
+The 'xml' string under each button is used to specify your own mark up. For instance:
+
+```
+'xml': '<span data-tei="country" data-tei-type="nation">{}</span>'
+```
+
+The mark up will be inserted as it is, except for {} which will be substituted with the the part of the text you have selected before clicking the button.
+
+Note that the mark up should be:
+* a well formed XML fragment: any open tag should be closed, elements cannot overlap, ...;
+* must be valid HTML: so you can't use TEI directly for instance, but you can design a TEI-inspired schema like in the example above;
+
+Read on if you want to know how to style your newly created mark up elements.
+
+## The style of the texts (since version 1.2.2)
 
 **Level**: intermediate
 
 TODO
 
-## The style of the texts (since version 1.2.2)
+## The style of new mark up (since version 1.2.2)
 
 **Level**: intermediate
 
