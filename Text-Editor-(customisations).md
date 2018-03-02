@@ -68,8 +68,8 @@ Here is the list of some commonly used buttons:
 ```
 TEXT_EDITOR_OPTIONS_CUSTOM = {
     'buttons': {
-        'mynation': {'label': 'Nation', 'xml': '<span data-tei="country" data-tei-type="nation">{}</span>'},
-        'mystate': {'label': 'State', 'xml': '<span data-tei="region" data-tei-type="state">{}</span>'},
+        'mynation': {'label': 'Nation', 'xml': '<span data-dpt="country" data-dpt-type="nation">{}</span>'},
+        'mystate': {'label': 'State', 'xml': '<span data-dpt="region" data-dpt-type="state">{}</span>'},
         'myplaces': {'label': 'Places', 'buttons': ['mynation', 'mystate']},
     }
     'toolbars': {
@@ -86,7 +86,7 @@ The above configuration in your local_settings.py adds three new buttons to tag 
 The 'xml' string under each button is used to specify your own mark up. For instance:
 
 ```
-'xml': '<span data-tei="country" data-tei-type="nation">{}</span>'
+'xml': '<span data-dpt="country" data-tei-type="nation">{}</span>'
 ```
 
 The mark up will be inserted as it is, except for {} which will be substituted with the the part of the text you have selected before clicking the button.
@@ -107,7 +107,37 @@ TODO
 
 **Level**: intermediate
 
-TODO
+Create or edit the following file to customise the appearance of the mark-up elements in the Text Editor:
+
+customisations/static/digipal_text/viewer/tinymce_custom.css
+
+For instance, to following styles will highlight the Nation and State markup in green in the Editing mode and add a small label 'Nation' or 'State' above them in the text.
+
+```
+.mce-content-body span[data-dpt=country],
+.mce-content-body span[data-dpt=region]
+{
+    background-color: rgba(0,255,100,0.35);
+}
+
+.mce-content-body span[data-dpt=country][data-dpt-type=nation]:before {
+    content: "Nation";
+}
+
+.mce-content-body span[data-dpt=region][data-dpt-type=state]:before {
+    content: "State";
+}
+```
+
+For the changes in the custom styles to be effective in your Docker site you need to restart the App with Kitematic. Then next time you go to the Text Editor web page force the web browser to load up you styles by pressing CTRL-F5 or (CMD-F5 on a mac).
+
+If you are not using docker, you'll need to run the following command after each modification:
+
+```
+python manage.py collectstatic --noinput
+```
+
+Then hard-refresh the web page with CTRL-F5 or (CMD-F5 on a mac).
 
 ## conversions of notational shorthands 
 
