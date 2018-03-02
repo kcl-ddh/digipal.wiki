@@ -101,7 +101,9 @@ Read on if you want to know how to style your newly created mark up elements.
 
 **Level**: intermediate
 
-TODO
+It is possible to customise the appearance of the text using CSS stylesheets. The system is very granular and modular, you can apply a specific style to each mark-up element, for each mode (viewing or editing), for each content type (e.g. translation, transcription) and for each display setting (see section below for intro about display settings).
+
+INCOMPLETE, TO BE DOCUMENTED
 
 ## The style of new mark up (since version 1.2.2)
 
