@@ -86,7 +86,7 @@ The above configuration in your local_settings.py adds three new buttons to tag 
 The 'xml' string under each button is used to specify your own mark up. For instance:
 
 ```
-'xml': '<span data-dpt="country" data-tei-type="nation">{}</span>'
+'xml': '<span data-dpt="country" data-dpt-type="nation">{}</span>'
 ```
 
 The mark up will be inserted as it is, except for {} which will be substituted with the the part of the text you have selected before clicking the button.
