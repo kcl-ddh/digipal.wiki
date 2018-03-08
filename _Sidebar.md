@@ -29,6 +29,7 @@
 
 **Archetype for developers**
 * [[Installing Archetype on a Web Server]]
+* [[Bulk Image Upload]]
 * [[The Javascript API Library]]
 * [[The Web API Syntax]]
 * [[Upgrading Archetype]]
