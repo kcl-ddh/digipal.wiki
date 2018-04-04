@@ -37,3 +37,6 @@
 **Troubleshooting**
 * [[Changing or Resetting Passwords]]
 * [[Fixing broken images in Docker]]
+
+**Credits**
+* [[Contributors]]
