@@ -31,3 +31,9 @@ This list not complete.
 
 * Debora Matos, 2011-2014
 * Matilda Watson, 2011-2014
+
+And many thanks to the countless other contributors who have generously shared their ideas, comments and enthusiasm with us of the years.
+
+# Note
+
+Please contact us if we have omitted your name here or if the information is incorrect. The above list is for specific contribution to the Archetype framework (as opposed to the projects it has supported or still supports).
