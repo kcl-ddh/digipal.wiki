@@ -2,10 +2,10 @@
 
 In alphabetical order:
 
-* Stewart J. Brookes, Product Owner, Project Investigator since 2011
-* Neil Jakeman, Analyst, since 2017
-* Geoffroy Noël, Product Manager, Lead Dev. & Analyst since 2013
-* Peter A. Stokes, Product Owner, Project Investigator since 2011
+* Stewart J. Brookes, currently Product Owner; Research Associate since 2011
+* Neil Jakeman, Analyst since 2017
+* Geoffroy Noël, Product Manager / Lead Dev. & Analyst since 2013
+* Peter A. Stokes, currently Product Owner, Project Director since 2011
 
 # Past collaborators
 
@@ -24,3 +24,10 @@ In reverse chronological order:
 * Riccardo Galdieri, Developer, April–June 2013
 * Wei Zhang (Vivi), UI/UX, February–March 2013
 * Ruth Mullett, Annotation UI & Testing, May–July 2012
+
+# Testing, ideas & feedback
+
+This list not complete.
+
+* Debora Matos, 2011-2014
+* Matilda Watson, 2011-2014
