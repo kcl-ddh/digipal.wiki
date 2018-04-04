@@ -1,3 +1,6 @@
+
+Archetype development is actively supported by King's Digital Laboratory (KDL) at King's College London (KCL) since 2017. Before that and, since the beginning in 2011, it had been developed within the Department of Digital Humanities, KCL.
+
 # Present Team
 
 In alphabetical order:
@@ -7,7 +10,7 @@ In alphabetical order:
 * Geoffroy Noël, Product Manager / Lead Dev. & Analyst since 2013
 * Peter A. Stokes, currently Product Owner, Project Director since 2011
 
-# Past collaborators
+# Past contributors
 
 In reverse chronological order:
 
@@ -32,7 +35,7 @@ This list not complete.
 * Debora Matos, 2011-2014
 * Matilda Watson, 2011-2014
 
-And many thanks to the countless other contributors who have generously shared their ideas, comments and enthusiasm with us of the years.
+And many thanks to the countless other contributors who have generously shared their ideas, comments and enthusiasm with us over the years.
 
 # Note
 
