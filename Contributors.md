@@ -2,25 +2,25 @@
 
 In alphabetical order:
 
-Stewart J. Brookes, Product Owner, Project Investigator since 2011
-Neil Jakeman, Analyst, since 2017
-Geoffroy Noël, Product Manager, Lead Dev. & Analyst since 2013
-Peter A. Stokes, Product Owner, Project Investigator since 2011
+* Stewart J. Brookes, Product Owner, Project Investigator since 2011
+* Neil Jakeman, Analyst, since 2017
+* Geoffroy Noël, Product Manager, Lead Dev. & Analyst since 2013
+* Peter A. Stokes, Product Owner, Project Investigator since 2011
 
 # Past collaborators
 
 In reverse chronological order:
 
-Giancarlo Buomprisco, Developer, 2013-14
-Stephan Hügel, Lead Developer, 2012
-Neil Jakeman, Developer, 2012
-Paul Caton, Analyst, 2011-12
-Jose Miguel Vieira, Lead Developer, 2011–12
-Beatriz Caballero, Lead Interface Developer, 2010-2012
+* Giancarlo Buomprisco, Developer, 2013-14
+* Stephan Hügel, Lead Developer, 2012
+* Neil Jakeman, Developer, 2012
+* Paul Caton, Analyst, 2011-12
+* Jose Miguel Vieira, Lead Developer, 2011–12
+* Beatriz Caballero, Lead Interface Developer, 2010-2012
 
 # Interns
 
-Jennifer Radecki, UI/UX reviewer, May–July 2013
-Riccardo Galdieri, Developer, April–June 2013
-Wei Zhang (Vivi), UI/UX, February–March 2013
-Ruth Mullett, Annotation UI & Testing, May–July 2012
+* Jennifer Radecki, UI/UX reviewer, May–July 2013
+* Riccardo Galdieri, Developer, April–June 2013
+* Wei Zhang (Vivi), UI/UX, February–March 2013
+* Ruth Mullett, Annotation UI & Testing, May–July 2012
