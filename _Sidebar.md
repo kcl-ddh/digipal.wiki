@@ -2,6 +2,9 @@
 
 [[Change Log]]
 
+**Credits**
+* [[Contributors]]
+
 **Getting Started**
 * [[Installing and Running Archetype]]
 
@@ -38,5 +41,3 @@
 * [[Changing or Resetting Passwords]]
 * [[Fixing broken images in Docker]]
 
-**Credits**
-* [[Contributors]]
