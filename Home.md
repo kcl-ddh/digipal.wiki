@@ -12,8 +12,8 @@ Archetype (previously called "the DigiPal framework") is a generic, open-source 
 - [Twelfth-century cursive charters from Scotland (Models of Authority)](https://www.modelsofauthority.ac.uk)
 - 'Proof-of-concept' experiments have also been done using the framework on Chinese, Mayan hieroglyphs, modern (20th-century) draft manuscripts, Cuneiform, early West Semitic scripts, and an analysis of halos in Renaissance painting.
 
-[Contributors](Contributors)
-
 The DigiPal Project formally ended on 30 September 2014, but the framework is still being updated and extended as part of the follow-on projects listed above.
 
 If you want to run the DigiPal framework on your own machine, please see [[Installing and Running Archetype]].
+
+## [Contributors](Contributors)
