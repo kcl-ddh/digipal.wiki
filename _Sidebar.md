@@ -7,6 +7,7 @@
 
 **Getting Started**
 * [[Installing and Running Archetype]]
+* [[Tutorial Videos]]
 
 **Using Archetype**
 * [[Collections]]
