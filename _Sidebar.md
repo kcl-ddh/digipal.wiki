@@ -37,6 +37,7 @@
 * [[The Javascript API Library]]
 * [[The Web API Syntax]]
 * [[Upgrading Archetype]]
+* [[Contributing to the code]]
 
 **Troubleshooting**
 * [[Changing or Resetting Passwords]]
