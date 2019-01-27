@@ -4,7 +4,7 @@ Git branches:
 
 Testing is currently entirely manual and done by the core Archetype team. All new features should be added to develop branch first, never to master directly. Please always keep develop functional, don't commit something that will break the framework; minor bugs are acceptable.
 
-Our aim is to follow gitflow, with develop, master and releases branches.
+Since version 2.2.1 our aim is to follow gitflow, with develop, master and releases branches.
 
 https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
 
