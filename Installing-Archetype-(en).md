@@ -20,8 +20,7 @@ Stable):
   * Mac: [https://store.docker.com/editions/community/docker-ce-desktop-mac](https://store.docker.com/editions/community/docker-ce-desktop-mac)
   * Windows: [https://store.docker.com/editions/community/docker-ce-desktop-windows](https://store.docker.com/editions/community/docker-ce-desktop-windows)
   * Linux Ubuntu: [https://store.docker.com/editions/community/docker-ce-server-ubuntu](https://store.docker.com/editions/community/docker-ce-server-ubuntu)
-  * Other systems:
-[https://store.docker.com/search?offering=community&type=edition](https://store.docker.com/search?offering=community&type=edition)
+  * Other systems: [https://store.docker.com/search?offering=community&type=edition](https://store.docker.com/search?offering=community&type=edition)
 2. Download and install ‘Kitematic’:
 [https://github.com/docker/kitematic/releases](https://github.com/docker/kitematic/releases)
 
@@ -41,15 +40,15 @@ single instruction to be pasted in as a single line (even if it appears
 as several lines in your e-mail). Be sure to select the correct option
 for your system!
 
-  Windows :
+   Windows :
   
-  `docker pull kingsdigitallab/archetype:latest; docker run -d --name archetype -p 9080:80 kingsdigitallab/archetype:latest; echo ”INSTALLED”;`
+   `docker pull kingsdigitallab/archetype:latest; docker run -d --name archetype -p 9080:80 kingsdigitallab/archetype:latest; echo ”INSTALLED”;`
   
-  Mac/Linux :
+   Mac/Linux :
 
-  `docker pull kingsdigitallab/archetype:latest; docker run -d --name archetype -v \~/Documents/Kitematic/archetype/home/digipal/digipal\_project:/home/digipal/digipal\_project:cached -p 9080:80 kingsdigitallab/archetype:latest; echo "INSTALLED”;`
+   `docker pull kingsdigitallab/archetype:latest; docker run -d --name archetype -v \~/Documents/Kitematic/archetype/home/digipal/digipal\_project:/home/digipal/digipal\_project:cached -p 9080:80 kingsdigitallab/archetype:latest; echo "INSTALLED”;`
 
-  Archetype will now automatically download, install and start up by itself. This will take some time, and you must wait until you see the message 'INSTALLED' in the terminal window. Be patient!
+   Archetype will now automatically download, install and start up by itself. This will take some time, and you must wait until you see the message 'INSTALLED' in the terminal window. Be patient!
 
 6. You can now close the terminal (type CTRL-D or 'exit').
 
@@ -59,7 +58,7 @@ You should now see a black pane 'Container logs', with a lot of text and
 ‘WEBSITE IS RUNNING’ at the end. If not then keep waiting until this
 message appears.
 
-  **If you are using Windows and you receive an error message about Hyper
+   **If you are using Windows and you receive an error message about Hyper
 V, VT-x, AMD-V or similar** then you probably do not have virtualisation
 enabled on your machine. Instructions to check if your machine has this,
 and how to fix it if not, are available at
