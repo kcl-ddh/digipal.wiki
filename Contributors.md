@@ -23,6 +23,7 @@ In reverse chronological order:
 
 # Interns
 
+* Valentina Gettatelli, Testing and Documentation, November 2017–February 2018
 * Jennifer Radecki, UI/UX reviewer, May–July 2013
 * Riccardo Galdieri, Developer, April–June 2013
 * Wei Zhang (Vivi), UI/UX, February–March 2013
@@ -30,10 +31,12 @@ In reverse chronological order:
 
 # Testing, ideas & feedback
 
-This list not complete.
+This list not complete but lists just some of the key contributors.
 
+* Ainoa Castro, 2015-17
 * Debora Matos, 2011-2014
 * Matilda Watson, 2011-2014
+* Members of the [Exon Domesday](http://www.exondomesday.ac.uk/about/project-team/) and [Models of Authority](https://www.modelsofauthority.ac.uk/about/project-team/) projects
 
 And many thanks to the countless other contributors who have generously shared their ideas, comments and enthusiasm with us over the years.
 
