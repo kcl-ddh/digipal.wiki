@@ -9,7 +9,7 @@
 Most of the search page user interface is defined by a large python dictionary called FACETED_SEARCH included in your Archetype instance:
 https://github.com/kcl-ddh/digipal/blob/master/digipal/views/faceted_search/settings.py
 
-Any customisation to the search interface requires you to modify that python dictionary in your local_settings.py file. You can create the file if it doesn't already exist. That file should be located under the digipal folder, at the same level as manage.py. 
+Any customisation to the search interface requires you to modify that python dictionary in your local_settings.py file. You can create the file if it doesn't already exist. That file should be located under the digipal folder, at the same level as urls.py. 
 
 First you'll need to import the FACETED_SEARCH dictionary and its helper class FacettedType:
 
