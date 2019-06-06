@@ -1,6 +1,8 @@
-WORK IN PROGRESS: this page contains fragments of instructions that will be reorganised at a later stage.
+**WORK IN PROGRESS**: this page contains fragments of instructions that will be reorganised at a later stage.
 
-Level: intermediate level of Python
+WARNING: any logical or syntax error in your files may stop your Archetype instance from working. Please make sure you **make a copy of the local_settings.py file before and after editing** it so you can always revert to a working configuration. Modifying the search won't break your data, so you don't necessarily have to backup your whole instance before proceeding.
+
+**Level: intermediate level of Python**
 
 # Prerequisites
 
