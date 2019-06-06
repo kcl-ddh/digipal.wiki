@@ -17,9 +17,9 @@ First you'll need to import the FACETED_SEARCH dictionary and its helper class F
 
 # How do I tell Archetype to load my changes?
 
-After changing settings.py you can restart the docker instance so it picks up your changes the next time you run it.
+After changing local_settings.py you can restart the docker instance so it picks up your changes the next time you run it.
 
-However editing settings.py is a risky business and time-consuming as it can easily break the startup sequence of your instance. If you are confident with the terminal it is advised that you try the following process instead:
+However editing local_settings.py is time-consuming and risky as it can easily break the startup sequence of your instance. If you are confident with the terminal it is advised that you try the following process instead:
 1. In kitematic, click the "Exec" button to start the terminal within your Archetype container
 2. Test the validity of your changes with the following line: `python manage.py check`
 
