@@ -10,10 +10,12 @@ Any customisation to the search interface requires you to make modifications to 
 
 # How do I change the label of a column in the faceted search?
 
-`# get the MS type from the FACETED_SEARCH dictionary`
-`# https://github.com/kcl-ddh/digipal/blob/master/digipal/views/faceted_search/settings.py#L62`
-`manuscripts = FacettedType.fromKey('manuscripts')`
+```
+# get the MS type from the FACETED_SEARCH dictionary
+# https://github.com/kcl-ddh/digipal/blob/master/digipal/views/faceted_search/settings.py#L62
+manuscripts = FacettedType.fromKey('manuscripts')
 
-`# get teh field https://github.com/kcl-ddh/digipal/blob/master/digipal/views/faceted_search/settings.py#L90`
-`sm = manuscripts.getField('shelfmark')`
-`sm['label'] = 'Inv. no.'`
+# get teh field https://github.com/kcl-ddh/digipal/blob/master/digipal/views/faceted_search/settings.py#L90
+sm = manuscripts.getField('shelfmark')
+sm['label'] = 'Inv. no.'
+```
