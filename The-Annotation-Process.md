@@ -55,7 +55,7 @@ A notification will pop up informing whether the request has been successful or 
 * **Yellow:** the annotation does not contain any feature, that is, it is not described. If **not** saved, yellow annotations are pink
 * **Green:** there is an annotation and it is stored
 * **Red:** an error has come up while drawing it
-* **Pink:** when an annotation has not been not saved
+* **Pink:** when an annotation has not been saved
 
 
 ## Settings
