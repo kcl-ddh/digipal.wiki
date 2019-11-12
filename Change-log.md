@@ -2,13 +2,13 @@ Please go to [Archetype Dockerhub](https://hub.docker.com/r/kingsdigitallab/arch
 
 # 2.3.1 - 28 Oct 2019
 
-New features:
+## New features
 
 * Text Editor panel ratios can be customised from the settings.py file
 * Added content attribution and show attributions on preview and text viewer
 * Added custom_label to ItemPart
 
-Bug fixes:
+## Bug fixes
 
 * gh-31: hand record page would crash when badly handling utf-8
 * Removed hard-coded http(s) prefix from google api
