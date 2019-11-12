@@ -43,7 +43,7 @@ Those changes are essentially written in new code, separate from the main reposi
 
 ## c) Web APIs
 
-Archetype offers a data API to read and update records in the database. It also has an API to access the texts.
+Archetype offers a [data API](https://github.com/kcl-ddh/digipal/wiki/The-Web-API-Syntax) to read and update records in the database. It also has an API to access the texts.
 
 You can use the API in two ways:
 * create XSLT transforms to produce pages based on the content of the database (e.g. show annotation, hands, ...)
