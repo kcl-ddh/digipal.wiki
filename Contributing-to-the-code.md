@@ -2,19 +2,21 @@
 
 Archetype code base is open source and fully available on github. It is written in Python 2 (Django 1.8), Javascript (jQuery), HTML, CSS and XSLT.
 
-## legacy system
+## Legacy system
 
 The framework is now considered **legacy** as many parts of the code are 8 year old, some functions are obsolete and the architecture relies on deprecated libraries. The system should receive a minor upgrade in the first half of 2020 to make it compatible with Django 2.2 and Python 3 but at the moment, without further funding, we cannot guarantee that the framework will be functional beyond 2023. King's College London doesn't pro-actively support, upgrade or enhance Archetype, we carry out critical maintenance and updates for the ongoing research project based on the framework.
 
-## lack of documentation and automated testing
+## Lack of documentation and automated testing
 
-The two biggest challenge for new developers are the lack of documentation (we only have inline documentation but no introduction to the code) and the lack of testing suite (mainly due to the fact that 75% of Archetype is front-end based and bypasses web APIs).
+The two biggest challenges for new developers are the lack of documentation (we only have inline documentation but no introduction to the code) and the lack of testing suite (mainly due to the fact that 75% of Archetype is front-end based and bypasses web APIs).
 
 Some of the code is very dense and convoluted, especially the Annotation, Collection and Editing components. We generally discourage people to make modifications there if they are not familiar with the system. The server-side code should be more accessible and easy to understand to Django developers.
 
 One important thing to keep in mind is that the same Archetype code base has been used to run ~15 web sites. All of them are very different (some work with coins, other with decoration, iconography, large text with dense markup, ...).  The code is very versatile and it is hard to think about all possible use cases at the same time. Testing your changes on one system is therefore unlikely to guarantee regressions in others.
 
 At the very least you should make and test your changes in a system which has many images, annotations, texts, collection items, ... and fully re-test all the main functions of the system both within and outside Docker.
+
+As mentioned above Archetype no longer have dedicated full time developers for maintenance / improvement. Developers with the required expertise now work on other research projects. The discussion, review and integration of your changes to the framework are therefore dependent on their limited availability. 
 
 # How can I adapt Archetype?
 
