@@ -37,7 +37,7 @@ If you need to fix a bug or add a new feature that is generic enough to benefit 
 
 ## b) Instance customisations
 
-If you want to introduce a new feature which is specific to a project, the easiest approach is to develop it as an add-on within the customisation area of the framework. The customisation system allows you to change the behaviour of the search page, the appearance, layout and content of some front-end pages. You can also add new database tables and admin forms.
+If you want to introduce a new feature which is specific to a project, the easiest approach is to develop it as an add-on within the customisation area of the framework. The customisation system allows you to change the behaviour of the [search page](https://github.com/kcl-ddh/digipal/wiki/Search-Page-%28customisations%29), the [Text Editor](https://github.com/kcl-ddh/digipal/wiki/Text-Editor-%28customisations%29), the appearance, layout and content of some front-end pages. You can also add new database tables and admin forms.
 
 Those changes are essentially written in new code, separate from the main repository. You'll be responsible to keep them up to date with latest version of Archetype and manually deploy them into your own instances of the framework.
 
