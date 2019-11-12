@@ -16,7 +16,7 @@ One important thing to keep in mind is that the same Archetype code base has bee
 
 At the very least you should make and test your changes in a system which has many images, annotations, texts, collection items, ... and fully re-test all the main functions of the system both within and outside Docker.
 
-As mentioned above Archetype no longer have dedicated full time developers for maintenance / improvement. Developers with the required expertise now work on other research projects. The discussion, review and integration of your changes to the framework are therefore dependent on their limited availability. Please be mindful of that before going ahead and investing your time into core modification of the framework (see option a) below). You might prefer to consider option c) or b) below.
+As mentioned above Archetype no longer have dedicated full time developers for maintenance / improvement. Developers with the required expertise now work on other research projects. **The discussion, review and integration of your changes to the framework are therefore dependent on their limited availability. Please be mindful of that before going ahead and investing your time into core modification of the framework (see option a) below). You might prefer to consider option c) or b) below.**
 
 # How can I adapt Archetype?
 
