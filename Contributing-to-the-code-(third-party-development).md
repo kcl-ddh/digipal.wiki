@@ -16,16 +16,16 @@ One important thing to keep in mind is that the same Archetype code base has bee
 
 At the very least you should make and test your changes in a system which has many images, annotations, texts, collection items, ... and fully re-test all the main functions of the system both within and outside Docker.
 
-As mentioned above Archetype no longer have dedicated full time developers for maintenance / improvement. Developers with the required expertise now work on other research projects. The discussion, review and integration of your changes to the framework are therefore dependent on their limited availability. 
+As mentioned above Archetype no longer have dedicated full time developers for maintenance / improvement. Developers with the required expertise now work on other research projects. The discussion, review and integration of your changes to the framework are therefore dependent on their limited availability. Please be mindful of that before going ahead and investing your time into core modification of the framework (see option a) below). You might prefer to consider option c) or b) below.
 
 # How can I adapt Archetype?
 
 There are three ways to adapt Archetype:
-1. modify or extend the shared code base
-2. create project-specific or reusable code customisations
-3. build on top of Archetype Web APIs
+* a) modify or extend the shared code base
+* b) create project-specific or reusable code customisations
+* c) build on top of Archetype Web APIs
 
-# Modifying the shared code base
+## a) Modifying the shared code base
 
 If you need to fix a bug or add a new feature that is generic enough to benefit all instances of the framework, the github code base is the best place. Please follow this procedure if you want your change to be incorporated into the main repository:
 
@@ -35,13 +35,13 @@ If you need to fix a bug or add a new feature that is generic enough to benefit 
 4. test your changes thoroughly to insure the changes do not create any regressions
 5. create a pull request for the KDL team to review
 
-## Instance customisations
+## b) Instance customisations
 
 If you want to introduce a new feature which is specific to a project, the easiest approach is to develop it as an add-on within the customisation area of the framework. The customisation system allows you to change the behaviour of the search page, the appearance, layout and content of some front-end pages. You can also add new database tables and admin forms.
 
 Those changes are essentially written in new code, separate from the main repository. You'll be responsible to keep them up to date with latest version of Archetype and manually deploy them into your own instances of the framework.
 
-## Web APIs
+## c) Web APIs
 
 Archetype offers a data API to read and update records in the database. It also has an API to access the texts.
 
