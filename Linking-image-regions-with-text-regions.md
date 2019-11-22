@@ -4,7 +4,7 @@ The Archetype Text Editor allows you to link marked-up elements from the transcr
 
 ![Archetype Text Editor with image and text regions](https://github.com/kcl-ddh/digipal/raw/master/digipal/doc/archetype-image-text2.png)
 
-_The above image shows the Image and Text panel open in the Text Editor. In the image panel, a rectangle surround the region that contains the word 'Romane' (7), its border is blue to indicate that it is selected. You can see the matching region in the Text panel below (9)._
+_The above image shows the Image panel (top) and Text panel (bottom). In the image panel, a rectangle surrounds the region that contains the word 'Romane' (7), its border is blue to indicate that it is currently selected. You can see the matching region in the Text panel below (9)._
 
 ## How do I create a new image region?
 
