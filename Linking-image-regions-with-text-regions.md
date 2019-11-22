@@ -2,6 +2,10 @@ The Archetype Text Editor allows you to link marked-up elements from the transcr
 
 **It is strongly recommended to ensure that the encoding and mark up of your text is final before you begin to link its parts to the image**. Although the system might cope with some changes in the text the most problematic situation is when you have multiple text regions with the same content (i.e. the exact same sequence of words) and you add or delete some of them. This is likely to upset the order of the links.
 
+![Archetype Text Editor with image and text regions](https://github.com/kcl-ddh/digipal/raw/master/digipal/doc/archetype-image-text2.png)
+
+_The above image shows the Image and Text panel open in the Text Editor. In the image panel, a region is drawn around 'Romane' (7), its border is blue to indicate that it is selected. You can see the matching region in the Text panel below (9). _
+
 ## How do I create a new image region?
 
 1. Go to the text editor for one of your item part or manuscript. Here we assume that you already have an image and a transcription available in the editor and your transcription is already marked-up.
