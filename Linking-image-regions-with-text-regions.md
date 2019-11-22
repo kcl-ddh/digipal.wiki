@@ -12,7 +12,7 @@ The Archetype Text Editor allows you to link marked-up elements from the transcr
 
 Notice that the drop down contains all available regions from the text. **Linked regions are black, others are yellow**. 
 
-## How to efficiently bulk-edit?
+## How to efficiently create a large number of image regions?
 
 You can repeat step 4 to 5 for each region. An alternative approach is to draw multiple rectangles then assign them to the text regions. The second approach might be faster but you might want to systematically **select each rectangle just after creating them** to make sure they are saved in the database. 
 
