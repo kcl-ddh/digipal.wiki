@@ -26,6 +26,7 @@
 * [[Adding Symbols (Letters)]]
 * [[Content Permissions]]
 * [[The Annotation Process]]
+* [[Linking image regions with text regions]]
 * [[Rebuilding the Indices]]
 
 **Customising the framework**
