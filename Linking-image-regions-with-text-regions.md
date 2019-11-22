@@ -46,4 +46,4 @@ Another thing to check is that none of the entries in the drop-down (3) are yell
 
 When you are not in editing mode you can move your mouse over the toolbar on top of the image panel, move over the eye icon (4) then click the 'Highlight Text Unit'. This will highlight all the image regions. It is preferable to use this than enter edit mode if you want to verify your work as it prevent any risk of making any modification by mistake.
 
-- Geoffroy Noel, 2019
+-- Geoffroy Noël, 2019
