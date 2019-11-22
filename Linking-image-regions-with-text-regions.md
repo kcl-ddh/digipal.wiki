@@ -36,4 +36,6 @@ b) click the text-regions in the Text panel, the image should zoom in and select
 
 Both a) and b) works in or outside the editing mode.
 
+Another thing to check is that none of the entries in the drop-down are yellow (apart from 'Unspecified').
+
 When you are not in editing mode you can move your mouse over the toolbar on top of the image panel, move over the eye icon then click the 'Highlight Text Unit'. This will highlight all the image regions. It is preferable to use this than enter edit mode if you want to verify your work as it prevent any risk of making any modification by mistake.
