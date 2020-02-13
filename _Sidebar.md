@@ -32,6 +32,7 @@
 **Customising the framework**
 * [[Text Editor (customisations)]]
 * [[Search Page (customisations)]]
+* [[Telling Archetype to Load Changes]]
 
 **Archetype for developers**
 * [[Installing Archetype on a Web Server]]
