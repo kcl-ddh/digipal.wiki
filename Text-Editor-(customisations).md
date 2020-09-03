@@ -1,6 +1,6 @@
 ## Words of warning
 
-Some of those customisations require you to edit the code or the settings files. **The syntax is** in Python or Javascript and every punctuation mark, separator are thus **very important**. The case is also important. X is different from x. Using the wrong syntax or case is likely to cause errors that will temporarily break part or all of your site and might be difficult to debug. 
+Some of these customisations require you to edit the code or the settings files. **The syntax is** in Python or Javascript and every punctuation mark, separator are thus **very important**. The case is also important. X is different from x. Using the wrong syntax or case is likely to cause errors that will temporarily break part or all of your site and might be difficult to debug. 
 
 The customisations marked as '**intermediate**' level can be carried out by someone familiar with a scripting language. The ones marked as '**advanced**' should be undertaken only be an experienced software developer.
 
