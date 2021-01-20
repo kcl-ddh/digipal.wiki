@@ -10,7 +10,7 @@ Ensure that the PostgreSQL server has the correct database and user: you will pr
 
 ### Nginx startup error
 
-If you are installing from scratch, be aware that nginx normally starts automatically after installation. This means that the `startup.sh` script will fail since port 80 is already occupied. Be sure then that nginx is stopped before running the startup script. (Information on stopping, starting and restarting nginx can be found, for instance, [here](https://phoenixnap.com/kb/nginx-start-stop-restart)).
+If you are installing from scratch, be aware that nginx normally starts automatically after installation. This means that the Archetype `startup.sh` script will fail since port 80 is already occupied. Be sure then that nginx is stopped before running the startup script. (Information on stopping, starting and restarting nginx can be found, for instance, [here](https://phoenixnap.com/kb/nginx-start-stop-restart)).
 
 ### Image server connection errors
 
