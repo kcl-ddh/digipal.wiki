@@ -1,5 +1,21 @@
 Docker is now the recommended way to install the DigiPal framework on your machine, and documentation for this is available on the [DigiPal Docker page](https://registry.hub.docker.com/u/gnoelddh/digipal/) and [[Running DigiPal with Kitematic]]. However, if you are an advanced user and wish to set up DigiPal as a production site then **the following, obsolete notes** written for legacy version 1.0 may contain some helpful information. **For more up to date information please consult the content of the /build folder in github and see how the Docker instance works**.
 
+## Installation tips
+
+We can give no official support for installation. However, here are some pointers to solving problems that people have had in the past, particularly when simply following the Docker build as these steps are not obvious from the Docker file alone.
+
+### Database connection error
+
+Ensure that the PostgreSQL server has the correct database and user: you will probably need to create the database and user and set permissions manually. This is sometimes also the case even when installing from the Docker build. Instructions for PostgreSQL are included under 'Database' below. Be sure that the details of the account match those of your local_settings.py. Of course this needs to be done before running `python manage.py migrate` and the following steps.
+
+### Nginx startup error
+
+If you are installing from scratch, be aware that nginx normally starts automatically after installation. This means that the `startup.sh` script will fail since port 80 is already occupied. Be sure then that nginx is stopped before running the startup script. (Information on stopping, starting and restarting nginx can be found, for instance, [here](https://phoenixnap.com/kb/nginx-start-stop-restart)).
+
+### Image server connection errors
+
+If you cannot see any images at all, be sure that you have set the correct image server path in local_settings.py. By default this will normally be localhost which is correct if you are running a local installation, but of course it will normally need to be changed for a full instance.
+
 ***
 
 # DEPRECATED instructions
