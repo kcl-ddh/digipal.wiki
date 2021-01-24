@@ -28,7 +28,7 @@ If you are using `build/startup.sh`, note that this uses `supervisord.conf` wher
 
 ### Database connection error
 
-Ensure that the PostgreSQL server has the correct database and user: you will probably need to create the database and user and set permissions manually. This is sometimes also the case even when installing from the Docker build. Instructions for PostgreSQL are included under 'Database' below. Be sure that the details of the account match those of your local_settings.py. Of course this needs to be done before running `python manage.py migrate` and the following steps.
+Ensure that the PostgreSQL server has the correct database and user: you will probably need to create the database and user and set permissions manually. This is sometimes also the case even when installing from the Docker build. Example instructions for PostgreSQL can be found at (https://github.com/kingsdigitallab/archetype-scriba#database) or in the obsolete page on [[Installing Archetype on a Web Server]], adjusting the details to match your local_settings.py. This step must of course be done before running `python manage.py migrate` or other Django interactions with the database.
 
 ### Nginx startup error
 
