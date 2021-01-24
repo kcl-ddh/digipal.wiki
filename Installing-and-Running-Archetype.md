@@ -15,3 +15,21 @@ Although we have deployed many instances of the site for research projects, we d
 To you install Archetype manually, outside docker, you'll need to clone the digipal repository, create your own project configuration and link the digipal folders from within your project folder. You can see a working example of that in the Scriba project repo, check the readme file and the structure of the repo:
 
 https://github.com/kingsdigitallab/archetype-scriba
+
+Here also are some pointers to solving problems that people have had in the past, in case these are helpful.
+
+### local_settings.py setup
+
+The file `digipal/local_settings.template.py` should be copied, renamed as `local_settings.py` and moved to the `digipal_build` folder as part of the setup process. At a minimum you will want to change the database connection parameters (particularly the default password, for whihc see also below), and probably fix the image server host (for which the default is `localhost`).
+
+### Database connection error
+
+Ensure that the PostgreSQL server has the correct database and user: you will probably need to create the database and user and set permissions manually. This is sometimes also the case even when installing from the Docker build. Instructions for PostgreSQL are included under 'Database' below. Be sure that the details of the account match those of your local_settings.py. Of course this needs to be done before running `python manage.py migrate` and the following steps.
+
+### Nginx startup error
+
+If you are installing from scratch, be aware that nginx normally starts automatically after installation. This means that the Archetype `startup.sh` script will fail since port 80 is already occupied. Be sure then that nginx is stopped before running the startup script. (Information on stopping, starting and restarting nginx can be found, for instance, [here](https://phoenixnap.com/kb/nginx-start-stop-restart)).
+
+### Image server connection errors
+
+If you cannot see any images at all, be sure that you have set the correct image server path in local_settings.py. By default this will normally be localhost which is correct if you are running a local installation, but of course it will normally need to be changed for a full instance.
