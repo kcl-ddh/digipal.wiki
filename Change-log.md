@@ -1,5 +1,28 @@
 Please go to [Archetype Dockerhub](https://hub.docker.com/r/kingsdigitallab/archetype/) page to learn which version you are using and how to upgrade your existing site.
 
+# 2.3.2 - 2nd March 2021
+
+## New Features
+
+* Improved the coloring of the annotations on the image viewer
+* Search field can now be transformed with a function by using 'transform' key on a faceted search field definition.
+* Added illustration_ductus field to the Graph model, an illustrative image that can be uploaded in the backend & shown on the search page
+* Added illustration field to the Allograph model, an illustrative image of the Allograph
+* Made the text viewer MAX_FRAGMENT_SIZE a settings.py variable so it can customised for each project
+* Added possibility to trigger global event when a button is clicked in the text editor
+* Added field name to model Textitempart
+* Added support for new type of models in the 'record in context' pages in the admin
+* Added 'plain' property to the Text Editor buttons
+
+## Bug fixes
+
+* the keyboard shortcuts on the image annotator would be captured even when typing in the note fields of an annotation
+* the double click event on the annotation to open its descriptive popup wasn't set up until the user first move or zoom the image.
+* some minor web accessibility fixes (blog page, collection page, home page, search page)
+* repository listing in admin now includes the place name for disambiguation. Creates the missing textcontent models when opening the text viewer
+* Added missing text_viewer base template
+* Made the image-text sync in the text editor work with unicode chars.
+
 # 2.3.1 - 28 Oct 2019
 
 ## New features
