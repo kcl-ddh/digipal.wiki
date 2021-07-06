@@ -16,7 +16,9 @@ To you install Archetype manually, outside docker, you'll need to clone the digi
 
 https://github.com/kingsdigitallab/archetype-scriba
 
-Here also are some pointers to solving problems that people have had in the past, in case these are helpful.
+## Troubleshooting
+
+Here are some pointers to solving problems that people have had in the past, in case these are helpful.
 
 ### local_settings.py setup
 
