@@ -12,9 +12,31 @@ A script is provided in the /build folder to create a zip from a Docker or Nativ
 
 # Quick guide
 
-## Launching a new Docker instance
+## Prerequisites
+
+Install Docker on your machine: https://docs.docker.com/get-docker/
+
+## Install a new Archetype docker instance
+
+From the command line:
+
+```mkdir -p ~/archetype && docker rm -f archetype; docker run -d --name archetype -v ~/archetype:/home/digipal/digipal_project:cached -p 9080:80 kingsdigitallab/archetype:2.5.1 && echo "Archetype running on http://localhost:9080"```
+
+## Browse the instance
+
+Point your browser to: http://localhost:9080 .
 
 ## Packaging your project content
 
+The following command will package all your Archetype content into a single file and leave it in the container.
+
+```docker exec archetype python build/zip_digipal_project.py```
+
+You can download it at:
+
+http://localhost:9080/static/archetype.tar.gz
+
 ## Restoring your package into a Docker instance
 
+```
+```docker exec archetype python build/zip_digipal_project.py```
