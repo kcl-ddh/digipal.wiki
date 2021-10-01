@@ -10,3 +10,11 @@ The docker version of Archetype is unconventional in the sense that it is made o
 
 A script is provided in the /build folder to create a zip from a Docker or Native instance. The zip file will contain all the project data & customisations and can be re-injected into a Docker instance and possibly a native instance.
 
+# Quick guide
+
+## Launching a new Docker instance
+
+## Packaging your project content
+
+## Restoring your package into a Docker instance
+
