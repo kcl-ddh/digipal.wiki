@@ -1,5 +1,13 @@
 Please go to [Archetype Dockerhub](https://hub.docker.com/r/kingsdigitallab/archetype/) page to learn which version you are using and how to upgrade your existing site.
 
+# 2.5 - 1st Oct 2021
+
+* upgraded docker container to ubuntu 18.04, psql 10.
+* fixed version of regex
+* manage.py dpmigrate db2csv: output now ignores cols starting with _ and sort them alphabetically.
+* Cover in the locus will now come before other folios. Support for quires with a letter, e.g. 10A or 10B. Support for bis/b in the locus, e.g. 64br or 64 bis v, correctly listed after non-bis folios.
+* local_settings.py now called after settigns_docker.py.
+
 # 2.4 - 2nd March 2021
 
 ## New Features
