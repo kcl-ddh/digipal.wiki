@@ -7,7 +7,7 @@ In alphabetical order:
 
 * Stewart J. Brookes, currently Product Owner; Research Associate since 2011
 * Neil Jakeman, Analyst since 2017
-* Geoffroy Noël, Product Manager / Lead Dev. & Analyst since 2013
+* Geoffroy Noël, Product Manager / Lead Developer & Research Analyst since 2013
 * Peter A. Stokes, currently Product Owner, Project Director since 2011
 
 # Past contributors
