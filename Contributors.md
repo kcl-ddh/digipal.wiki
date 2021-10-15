@@ -1,5 +1,5 @@
 
-Archetype development is actively supported by [King's Digital Laboratory (KDL) at King's College London (KCL)](https://www.kdl.kcl.ac.uk/) since 2017. Before then it had been developed within the Department of [Digital Humanities, KCL](https://www.kcl.ac.uk/artshums/depts/ddh/index.aspx) (2011-2017).
+Archetype is maintained by [King's Digital Laboratory (KDL) at King's College London (KCL)](https://www.kdl.kcl.ac.uk/) since 2017. Before then it had been developed within the Department of [Digital Humanities, KCL](https://www.kcl.ac.uk/artshums/depts/ddh/index.aspx) (2011-2017).
 
 # Present Team
 
