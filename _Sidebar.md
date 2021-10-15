@@ -4,6 +4,7 @@
 
 **Credits**
 * [[Contributors]]
+* [[Archetype Stack]]
 
 **Getting Started**
 * [[Installing and Running Archetype]]
