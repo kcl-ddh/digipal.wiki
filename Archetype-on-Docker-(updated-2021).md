@@ -38,5 +38,5 @@ http://localhost:9080/static/archetype.tar.gz
 
 ## Restoring your package into a Docker instance
 
-```
-```docker exec archetype python build/zip_digipal_project.py```
+Stop the container. Completely remove the content of the digipal_project folder. Copy archetype.tar.gz into the folder. Restart the container.
+  
