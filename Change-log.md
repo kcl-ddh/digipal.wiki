@@ -1,5 +1,9 @@
 Please go to [Archetype Dockerhub](https://hub.docker.com/r/kingsdigitallab/archetype/) page to learn which version you are using and how to upgrade your existing site.
 
+# 2.7 and above
+
+See [the Archetype releases page](https://github.com/kcl-ddh/digipal/releases)
+
 # 2.5.1 - 1st Oct 2021
 
 * upgraded docker container to ubuntu 18.04, psql 10.
