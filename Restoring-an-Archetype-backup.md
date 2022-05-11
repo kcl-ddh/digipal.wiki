@@ -90,15 +90,18 @@ site is running well, you can space disk space on your computer by
 removing the ~/archetype/archetype.tar from your archetype folder as it
 is no longer needed.
 
-## 10. Create a new backup if needed
+## 10. Back up regularly
 
 If you are editing the content of your site it is advised to 
 create a new backup from time to time to protect your data from any accident.
 
-Note that this process is not optimised and consumes a huge amount of additional disk space (twice the size of your original backup file).
-So please make sure you have enough space available on your machine before starting this process.
+Note that this process is not optimised and consumes a huge amount 
+of additional disk space (twice the size of your original backup file).
+So please make sure you have enough space available 
+on your machine before starting this process.
 
-You can create a new backup by going to [http://localhost:9080/digipal/search/index/](http://localhost:9080/digipal/search/index/)
+You can create a new backup by going to 
+[http://localhost:9080/digipal/search/index/](http://localhost:9080/digipal/search/index/)
 and clicking the 'Package data' button at the bottom of the page.
 Please do not click a second time on the button. 
 
@@ -108,5 +111,7 @@ Eventually the red 'cancel' button will disappear.
 Please don't use the 'download' button as this will create yet
 another copy, which is unnecessary and may fill up your disk.
 
-Instead you can save the new backup, located in ~/archetype/static/archetype.tar.gz
-on a separate storage device according to step 1. Then delete it from your computer to save space.
+Instead you can save the new backup, 
+located in ~/archetype/static/archetype.tar.gz
+on a separate storage device according to step 1. 
+Then delete it from your computer to save space.
