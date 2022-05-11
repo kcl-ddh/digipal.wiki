@@ -12,18 +12,17 @@ your machine using Docker.
 disk (USB key or external hard drive). This will save space on your computer and reduce 
 the risk of an accidental removal.
 
-## 2. Unzip the backup file in an empty folder
+## 2. Place the backup file in an empty folder
 
-Create a new folder and unzip the file there. 
-You should be able to do that from a file manager.
-Otherwise you can also use the following commands in a terminal:
+Create a new folder and copy archetype.tar.gz there. 
+Make sure there is no other file or directory in that folder before installing archetype.
 
-```bash
-mkdir archetype
-cd archetype
-# now copy your archetype.tar.gz in the archetype folder
-gunzip archetype.tar.gz
-```
+The following steps assume that you have created a folder 'archetype'
+directly under your home directory.
+
+You can do that from the command line with the following instruction:
+
+`mkdir ~/archetype`  
 
 ## 3. Install Docker Desktop
 
@@ -34,7 +33,7 @@ for instructions on how to download, install and start Docker.
 
 Start a terminal session in your archetype folder and run the following command:
 
-`docker stop archetype; docker run --name archetype -v  ~/src/prj/archdock/content/mparispal/tst:/home/digipal/digipal_project:cached -p 9080:80 kingsdigitallab/archetype:latest`
+`docker stop archetype; docker run --name archetype -v  ~/archetype:/home/digipal/digipal_project:cached -p 9080:80 kingsdigitallab/archetype:latest`
 
 The first time you run this command, it may take several minutes before the site is launched. This is because the content is unpacked, the database restored and the search re-indexed. Please be patient as some of these steps can appear to move very slowly.
 
@@ -83,3 +82,31 @@ Use Docker Desktop to restart Archetype,
 or use the following command from the terminal:
 
 `docker start archetype`
+
+## 9. Saving space
+
+**IF you have made a copy of your backup file in step 1** above and your
+site is running well, you can space disk space on your computer by
+removing the ~/archetype/archetype.tar from your archetype folder as it
+is no longer needed.
+
+## 10. Create a new backup if needed
+
+If you are editing the content of your site it is advised to 
+create a new backup from time to time to protect your data from any accident.
+
+Note that this process is not optimised and consumes a huge amount of additional disk space (twice the size of your original backup file).
+So please make sure you have enough space available on your machine before starting this process.
+
+You can create a new backup by going to [http://localhost:9080/digipal/search/index/](http://localhost:9080/digipal/search/index/)
+and clicking the 'Package data' button at the bottom of the page.
+Please do not click a second time on the button. 
+
+You can refresh the page occasionally to check the progress.
+Eventually the red 'cancel' button will disappear.
+
+Please don't use the 'download' button as this will create yet
+another copy, which is unnecessary and may fill up your disk.
+
+Instead you can save the new backup, located in ~/archetype/static/archetype.tar.gz
+on a separate storage device according to step 1. Then delete it from your computer to save space.
