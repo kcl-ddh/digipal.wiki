@@ -6,6 +6,12 @@ the image files, the configuration and customisations of your Archetype instance
 The software itself is hosted on Dockerhub and can be downloaded and run on
 your machine using Docker.
 
+Those instructions have been tested on a Linux machine. They should work fine on a
+Mac. We apologise to the Windows users as they may require some adaptations for that
+operating system. Please create a new issue on github if you need help and we'll
+try to respond when we can. Running the following commands from the 
+Windows Subsystem for Linux (WSL) is probably the best approach.
+
 ## 1. Save your backup on a separate disk
 
 **Before** restoring your backup, it is **strongly recommended** to save a copy to a separate
@@ -102,7 +108,7 @@ on your machine before starting this process.
 
 You can create a new backup by going to 
 [http://localhost:9080/digipal/search/index/](http://localhost:9080/digipal/search/index/)
-and clicking the 'Package data' button at the bottom of the page.
+and clicking the 'Package your content' button at the bottom of the page.
 Please do not click a second time on the button. 
 
 You can refresh the page occasionally to check the progress.
