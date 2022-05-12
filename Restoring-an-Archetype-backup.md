@@ -1,22 +1,24 @@
 # How do I restore an Archetype backup?
 
-This document explains how to restore restore the backup of an Archetype instance.
-The file is usually named archetype.tar.gz and contains all the database content
+This document explains how to restore a backup of an Archetype instance.
+The file is usually named `archetype.tar.gz` and contains the database,
 the image files, the configuration and customisations of your Archetype instance.
-The software itself is hosted on Dockerhub and can be downloaded and run on
+The software itself is hosted separately on Dockerhub and can be downloaded and run on
 your machine using Docker.
 
-Those instructions have been tested on a Linux machine. They should work fine on a
-Mac. We apologise to the Windows users as they may require some adaptations for that
-operating system. Please create a new issue on github if you need help and we'll
-try to respond when we can. Running the following commands from the 
-Windows Subsystem for Linux (WSL) is probably the best approach.
+The following instructions have been tested on a Linux machine. 
+They should work fine on a Mac. 
+The terminal instruction / commands supplied in this document are
+designed for Mac & Linux but may need some adaptation for Windows. 
+Please create a new issue on github if you need help 
+and we'll try to respond when we can. 
 
 ## 1. Save your backup on a separate disk
 
-**Before** restoring your backup, it is **strongly recommended** to save a copy to a separate
-disk (USB key or external hard drive). This will save space on your computer and reduce 
-the risk of an accidental removal.
+**Before** restoring your backup, it is **strongly recommended** 
+to save a copy to a separate disk (USB key or external hard drive). 
+This will save space on your computer 
+and reduce the risk of accidental removal.
 
 ## 2. Place the backup file in an empty folder
 
@@ -41,7 +43,9 @@ Start a terminal session in your archetype folder and run the following command:
 
 `docker stop archetype; docker run --name archetype -v  ~/archetype:/home/digipal/digipal_project:cached -p 9080:80 kingsdigitallab/archetype:latest`
 
-The first time you run this command, it may take several minutes before the site is launched. This is because the content is unpacked, the database restored and the search re-indexed. Please be patient as some of these steps can appear to move very slowly.
+It may take several minutes before the application is downloaded and launched. 
+This is because the content is unpacked, the database restored and the search re-indexed. 
+Please be patient as some of these steps can appear to move very slowly.
 
 If all goes well you should eventually see the following output at the end:
 ```
@@ -52,19 +56,23 @@ WEBSITE IS RUNNING
 
 ## 5. Visit your Archetype web site
 
-Point your browser to the following address [http://localhost:9080/](http://localhost:9080/) and the home page should appear.
+Point your browser to the following address 
+[http://localhost:9080/](http://localhost:9080/) 
+and the Archetype home page should appear.
 
 ## 6. Create a new superuser
 
-In many cases you'll want to log into Archetype (see the link in the footer) to edit or view all your content. 
+In many cases you'll want to log into Archetype (see the link in the footer of your site) 
+to edit or view all your content. 
 If you already have a user and remember the password you can skip this step. 
-Otherwise you'll need to create a new superuser (i.e. a user that has full permission to the content and admin interface).
+Otherwise you'll need to create a new superuser 
+(i.e. a user who has full permission to the content and admin interface).
 
 Open a new terminal session and type the following command:
 
 `docker exec -ti archetype python manage.py createsuperuser`
 
-Then fill in the form.
+Then fill in the form (Email field can be left blank).
 ```bash
 Username (leave blank to use 'root'): jsmith    
 Email address: 
@@ -99,11 +107,12 @@ is no longer needed.
 ## 10. Back up regularly
 
 If you are editing the content of your site it is advised to 
-create a new backup from time to time to protect your data from any accident.
+create a new backup from time to time to avoid accidental 
+loss of your data.
 
 Note that this process is not optimised and consumes a huge amount 
 of additional disk space (twice the size of your original backup file).
-So please make sure you have enough space available 
+So please **make sure you have enough space** available
 on your machine before starting this process.
 
 You can create a new backup by going to 
