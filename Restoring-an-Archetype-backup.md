@@ -100,7 +100,7 @@ or use the following command from the terminal:
 ## 9. Saving space
 
 **IF you have made a copy of your backup file in step 1** above and your
-site is running well, you can space disk space on your computer by
+site is running well, you can save disk space on your computer by
 removing the ~/archetype/archetype.tar from your archetype folder as it
 is no longer needed.
 
