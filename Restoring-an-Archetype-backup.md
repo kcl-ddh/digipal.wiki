@@ -86,16 +86,16 @@ You can now log in using that user and password.
 ## 7. Stop your web site
 
 To stop the Archetype, you can use Docker Desktop interface 
-or use the following command from the terminal:
+or use the following command from a new terminal window:
 
 `docker stop archetype`
 
 ## 8. Restart Archetype
 
 Use Docker Desktop to restart Archetype, 
-or use the following command from the terminal:
+or use the following command from a new terminal window:
 
-`docker start archetype`
+`docker start -a archetype`
 
 ## 9. Saving space
 
