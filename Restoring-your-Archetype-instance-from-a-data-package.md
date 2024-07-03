@@ -7,7 +7,7 @@ The package contains the following data:
 * any stylistic or functional customisation to your site
 * the high resolution image files (originals format and/or JP2 compressed) of your annotated objects (e.g. manuscripts) 
 
-Note that some data packages may not contain the 
+Note that some data packages may not contain the high resolution images. If they are particularly large, KDL may have shared the images with you separately.
 
 **Please make sure you create a backup of your data package** on a dedicated storage when you receive it as KDL may not always be able to send you a new copy. 
 
@@ -26,4 +26,56 @@ For more information on how to install Archetype using Docker see [Dockerhub](ht
 5. wait while the package is being restored, this may take 20 minutes or more
 6. check your website at the usual address (typically http://localhost:9080 if you followed the Dockerhub instructions)
 
+## Detailed instructions
+
+This is a quick set of detailed instructions for Mac / Linux systems. For more details please read the documentation on Dockerhub.
+
+### Install a vanilla Archetype instance
+
+```bash
+# create your project folder which will contain all your site data
+mkdir -p ~/archetype/home/digipal/digipal_project;
+# download and launch Archetype with Docker
+docker run -d --name archetype -v  ~/archetype/home/digipal/digipal_project:/home/digipal/digipal_project:cached  -p 9080:80 kingsdigitallab/archetype:latest;
+```
+
+If all goes well the vanilla site should be running at http://localhost:9080/. Feel free to modify the parameters (port, folder) to your liking.
+
+### Stop the instance
+
+```bash
+docker stop archetype
+```
+
+### Empty the project folder
+
+```bash
+rm -rf ~/archetype/home/digipal/digipal_project/*;
+```
+
+### Copy your data package in the project folder
+
+```bash
+cp PATH_TO_MY_DATA_PACKAGE ~/archetype/home/digipal/digipal_project/.;
+```
+
+Where PATH_TO_MY_DATA_PACKAGE usually ends with .tar.gz
+
+### Restart your Archetype instance
+
+```bash
+docker start archetype
+```
+
+### Wait...
+
+Restoring may take a while. You can check progress or errors using docker log command.
+
+```bash
+docker logs --follow archetype
+```
+
+### Test
+
+Point your browser to your site URL: http://localhost:9080/ 
 
