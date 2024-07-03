@@ -28,7 +28,7 @@ For more information on how to install Archetype using Docker see [Dockerhub](ht
 
 ## Detailed instructions
 
-This is a quick set of detailed instructions for Mac / Linux systems. For more details please read the documentation on Dockerhub.
+This is a quick set of detailed instructions for Mac / Linux systems. **For more details please read the documentation on Dockerhub**.
 
 ### Install a vanilla Archetype instance
 
@@ -41,19 +41,19 @@ docker run -d --name archetype -v  ~/archetype/home/digipal/digipal_project:/hom
 
 If all goes well the vanilla site should be running at http://localhost:9080/. Feel free to modify the parameters (port, folder) to your liking.
 
-### Stop the instance
+### 1. Stop the instance
 
 ```bash
 docker stop archetype
 ```
 
-### Empty the project folder
+### 2. Empty the project folder
 
 ```bash
 rm -rf ~/archetype/home/digipal/digipal_project/*;
 ```
 
-### Copy your data package in the project folder
+### 3. Copy your data package in the project folder
 
 ```bash
 cp PATH_TO_MY_DATA_PACKAGE ~/archetype/home/digipal/digipal_project/.;
@@ -61,13 +61,13 @@ cp PATH_TO_MY_DATA_PACKAGE ~/archetype/home/digipal/digipal_project/.;
 
 Where PATH_TO_MY_DATA_PACKAGE usually ends with .tar.gz
 
-### Restart your Archetype instance
+### 4. Restart your Archetype instance
 
 ```bash
 docker start archetype
 ```
 
-### Wait...
+### 5. Wait...
 
 Restoring may take a while. You can check progress or errors using docker log command.
 
@@ -75,7 +75,7 @@ Restoring may take a while. You can check progress or errors using docker log co
 docker logs --follow archetype
 ```
 
-### Test
+### 6. Test
 
 Point your browser to your site URL: http://localhost:9080/ 
 
