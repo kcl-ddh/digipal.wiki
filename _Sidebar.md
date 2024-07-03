@@ -42,6 +42,7 @@
 * [[The Web API Syntax]]
 * [[Upgrading Archetype]]
 * [[Contributing to the code (third party development)]]
+* [[Restoring an Archetype backup]]
 
 **Troubleshooting**
 * [[Changing or Resetting Passwords]]
